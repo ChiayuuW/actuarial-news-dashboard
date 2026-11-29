@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-11-28T19:14:11+00:00",
+  "generatedAt": "2026-11-29T19:39:13+00:00",
   "news": [],
   "jobs": [
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Kaiser Permanente",
+      "location": "Pasadena, Los Angeles County",
+      "market": "Life",
+      "posted": "2026-11-29",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Valuation"
+      ],
+      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
+      "url": "https://www.adzuna.com/details/5982609005?utm_medium=api&utm_source=75b5032a"
+    },
     {
       "source": "Adzuna",
       "role": "Actuarial Analyst I",
@@ -9,7 +25,7 @@
       "location": "Atlanta, Fulton County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 0,
+      "postedAgeDays": 1,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -24,13 +40,13 @@
       "location": "San Antonio, Bexar County",
       "market": "Actuarial",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Job Description Why USAA? \\n At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek to be the 1 choice for the military community and their families. \\n \\n Embrace a fulfilling career at USAA, where our core values – honesty, integrity, loyalty and service – define how we treat each other and our members. Be part of what truly makes us special and impactful. \\n \\n We are proud to support a…",
-      "url": "https://www.adzuna.com/land/ad/5981119330?se=NDb05F_r8RG9S4jfcVf4Cw&utm_medium=api&utm_source=75b5032a&v=3C7BBA160292E942338B502DC7455B02E52F1F29"
+      "url": "https://www.adzuna.com/land/ad/5981119330?se=9nxvjizs8RGPKfIUkWfQjg&utm_medium=api&utm_source=75b5032a&v=3C7BBA160292E942338B502DC7455B02E52F1F29"
     },
     {
       "source": "Adzuna",
@@ -39,7 +55,7 @@
       "location": "Philadelphia, Philadelphia County",
       "market": "Health",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -56,7 +72,7 @@
       "location": "US",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -72,7 +88,7 @@
       "location": "Alameda Pt, Alameda County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -88,7 +104,7 @@
       "location": "Pasadena, Los Angeles County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -104,7 +120,7 @@
       "location": "Alameda Pt, Alameda County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -120,7 +136,7 @@
       "location": "US",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -135,7 +151,7 @@
       "location": "US",
       "market": "Actuarial",
       "posted": "2026-11-26",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -150,7 +166,7 @@
       "location": "West Des Moines, Polk County",
       "market": "Actuarial",
       "posted": "2026-11-26",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -165,7 +181,7 @@
       "location": "US",
       "market": "Health",
       "posted": "2026-11-26",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -180,7 +196,7 @@
       "location": "Indianapolis, Marion County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -195,7 +211,7 @@
       "location": "US",
       "market": "Pricing/Reserving",
       "posted": "2026-11-26",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -211,7 +227,7 @@
       "location": "New Jersey, US",
       "market": "Pricing/Reserving",
       "posted": "2026-11-26",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -228,12 +244,12 @@
       "location": "Oakwood, Montgomery County",
       "market": "Actuarial",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
-      "summary": "Actuarial Analyst I Apply (https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/Actuarial-Analyst-I\\_R14627/apply) remote type Remote locations Remote time type Full time posted on Posted 6 Days Ago job requisition id R14627 Job Summary: The Actuarial Analyst I is responsible for providing timely, accurate, and actionable data and analysis supporting the department, area, and corporate key initiatives. Essential Functions: Develops actionable recommendations to management relat…",
+      "summary": "Actuarial Analyst I Apply (https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/Actuarial-Analyst-I\\_R14627/apply) remote type Remote locations Remote time type Full time posted on Posted 7 Days Ago job requisition id R14627 Job Summary: The Actuarial Analyst I is responsible for providing timely, accurate, and actionable data and analysis supporting the department, area, and corporate key initiatives. Essential Functions: Develops actionable recommendations to management relat…",
       "url": "https://www.adzuna.com/details/5978352126?utm_medium=api&utm_source=75b5032a"
     },
     {
@@ -243,7 +259,7 @@
       "location": "Oakland, Alameda County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -259,7 +275,7 @@
       "location": "Oakland, Alameda County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -275,7 +291,7 @@
       "location": "Mason, Warren County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -290,7 +306,7 @@
       "location": "Illinois Medical District, Chicago",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -305,7 +321,7 @@
       "location": "Atlanta, Fulton County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -320,7 +336,7 @@
       "location": "Wellston, Saint Louis County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -335,7 +351,7 @@
       "location": "Uptown, Marion County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -350,7 +366,7 @@
       "location": "Tallahassee, Leon County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -365,7 +381,7 @@
       "location": "Waukesha, Waukesha County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -380,7 +396,7 @@
       "location": "Strathmoor Manor, Jefferson County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -395,7 +411,7 @@
       "location": "Glendale, Denver",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -410,7 +426,7 @@
       "location": "Capitol, Richmond",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -425,7 +441,7 @@
       "location": "Norfolk, Norfolk City",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -440,7 +456,7 @@
       "location": "Indianapolis, Marion County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 3,
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -455,7 +471,7 @@
       "location": "Peck Slip, Manhattan",
       "market": "Pricing/Reserving",
       "posted": "2026-11-24",
-      "postedAgeDays": 4,
+      "postedAgeDays": 5,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -472,7 +488,7 @@
       "location": "US",
       "market": "Actuarial",
       "posted": "2026-11-22",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -487,7 +503,7 @@
       "location": "Pasadena, Los Angeles County",
       "market": "Health",
       "posted": "2026-11-22",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -499,44 +515,12 @@
     },
     {
       "source": "Adzuna",
-      "role": "Reinsurance Analyst I",
-      "company": "USAA",
-      "location": "Phoenix, Maricopa County",
-      "market": "Life",
-      "posted": "2026-11-22",
-      "postedAgeDays": 6,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Reinsurance"
-      ],
-      "summary": "San Antonio Home Office I Tampa Campus Colorado Springs Campus Tampa Crosstown Phoenix Campus (Main) Full time R0122729 Why USAA? At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek to be the 1 choice for the military community and their families. Embrace a fulfilling career at USAA, where our core values - honesty, integrity, loyalty and service - define how we treat each other and our…",
-      "url": "https://www.adzuna.com/details/5975088921?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Reinsurance Analyst I",
-      "company": "USAA",
-      "location": "Colorado Springs, El Paso County",
-      "market": "Life",
-      "posted": "2026-11-22",
-      "postedAgeDays": 6,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Reinsurance"
-      ],
-      "summary": "San Antonio Home Office I Tampa Campus Colorado Springs Campus Tampa Crosstown Phoenix Campus (Main) Full time R0122729 Why USAA? At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek to be the 1 choice for the military community and their families. Embrace a fulfilling career at USAA, where our core values - honesty, integrity, loyalty and service - define how we treat each other and our…",
-      "url": "https://www.adzuna.com/details/5975062521?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
       "role": "Actuarial Analyst I",
       "company": "Elevance Health",
       "location": "Strathmoor Manor, Jefferson County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -551,7 +535,7 @@
       "location": "Mason, Warren County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -566,7 +550,7 @@
       "location": "Uptown, Marion County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -581,7 +565,7 @@
       "location": "Atlanta, Fulton County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -596,7 +580,7 @@
       "location": "Wellston, Saint Louis County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -611,7 +595,7 @@
       "location": "Waukesha, Waukesha County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -626,7 +610,7 @@
       "location": "Pico Heights, Los Angeles County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -641,7 +625,7 @@
       "location": "Capitol, Richmond",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -656,7 +640,7 @@
       "location": "Norfolk, Norfolk City",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -671,7 +655,7 @@
       "location": "Atlanta, Fulton County",
       "market": "Life",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -686,7 +670,7 @@
       "location": "Carnegie, Caddo County",
       "market": "Pricing/Reserving",
       "posted": "2026-11-21",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -702,7 +686,7 @@
       "location": "Pasadena, Los Angeles County",
       "market": "Health",
       "posted": "2026-11-20",
-      "postedAgeDays": 8,
+      "postedAgeDays": 9,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -719,7 +703,7 @@
       "location": "Hopkins, Hennepin County",
       "market": "Health",
       "posted": "2026-11-19",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -734,7 +718,7 @@
       "location": "Oklahoma City, Oklahoma County",
       "market": "Pricing/Reserving",
       "posted": "2026-11-19",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -745,27 +729,12 @@
     },
     {
       "source": "Adzuna",
-      "role": "Banks and Insurers Analyst",
-      "company": "Cobalt",
-      "location": "US",
-      "market": "Pricing/Reserving",
-      "posted": "2026-11-18",
-      "postedAgeDays": 10,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Job Type: Flexible Contract (Remote) Cobalt is hiring experienced financial institutions analysts, investors and actuaries to evaluate how well AI models analyse banks and insurance companies. Each case is built around a single institution or decision as of a specific date, and recreates the work a specialist analyst does: the regulatory and financial disclosures, the earnings, capital or reserve model, and the final view. Your job is to make each case realistic, difficult and gradable, so that…",
-      "url": "https://www.adzuna.com/details/5969929495?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
       "role": "Actuarial Analyst IV",
       "company": "Univera Healthcare",
       "location": "Rochester, Monroe County",
       "market": "Health",
       "posted": "2026-11-15",
-      "postedAgeDays": 13,
+      "postedAgeDays": 14,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -780,30 +749,13 @@
       "location": "Rochester, Monroe County",
       "market": "Health",
       "posted": "2026-11-15",
-      "postedAgeDays": 13,
+      "postedAgeDays": 14,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Job Description: Summary: The Actuarial Analyst performs actuarial services in support of Health Plan operations and monitors and maintains financial solvency through the understanding of current data & environment and modeling of future events. This role is amongst the group that is responsible for providing a range of experience working to establishing rates, rating structures and systems and reserves. The Actuarial Analyst has accountability to providing in depth analysis on the overall risk…",
       "url": "https://www.adzuna.com/details/5966708423?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Assistant",
-      "company": "Accredited Insurance",
-      "location": "Meadows, Hudson County",
-      "market": "Pricing/Reserving",
-      "posted": "2026-11-14",
-      "postedAgeDays": 14,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Pricing",
-        "Reserving"
-      ],
-      "summary": "The Actuarial Assistant supports pricing, reserving, and risk analysis at our property and casualty (P&C) insurance firm. The role applies actuarial methods to data from specialty programs and personal and commercial lines and supports actuarial work across departments. Key Responsibilities Actuarial Analysis & Reviews Gathers and cleans data for use in actuarial studies. Supports reserving and pricing studies. Evaluate statutory and regulatory impacts on actuarial models. Apply actuarial metho…",
-      "url": "https://www.adzuna.com/details/5965537774?utm_medium=api&utm_source=75b5032a"
     }
   ],
   "jobSearchLinks": [
