@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:00:00+00:00",
+  "generatedAt": "2026-12-05T19:38:22+00:00",
   "news": [
     {
       "title": "Life insurance regulation: The main issues to watch in 2027 - InsuranceNewsNet",
@@ -10,6 +10,16 @@
       "summary": "Life insurance regulation: The main issues to watch in 2027 InsuranceNewsNet",
       "whyItMatters": "Relevant to annuity pricing, illustration assumptions, policyholder behavior, reserves, and product risk.",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEwxeHAtX1hLMndjdkg2emo2blRmc3dtd0E1cGE3amRyRVhrbkx0d3RHVWJJUFVxR21yaWN5dWxtZzExS1prMnZNd19aa1VPbFdJMFpzRWU5bGpyM2Q3dmt5bHkyNzA2RGZjVVBlcWZraDF4aU1wM3k1bWRzRGhtVmlTX2VjUVVhOXF4UmFqUC1KZk9VNF9KWjZqWlg5ZHc?oc=5"
+    },
+    {
+      "title": "How Has the ACA Changed Since It Was First Passed? - The Affordable Care Act 101 - KFF",
+      "source": "Google News: ACA premium rate review actuarial health i",
+      "category": "Health",
+      "priority": "High",
+      "published": "2026-11-30 08:00",
+      "summary": "How Has the ACA Changed Since It Was First Passed? - The Affordable Care Act 101 KFF",
+      "whyItMatters": "Relevant to health pricing, claims trend, rate filing, reserving, and utilization monitoring.",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZVBWQTFFVm12VXpBbGtFT1JiSUF6MXJ3dTBYYWF6eWpEMVhHcHhwUXdfelJlTVJrZXhldjE5b3ZsS1ZkVE10TXNycldqTjlJdVJzYXV3ako0WV9FNHJ0VGlQMlRFa2hWT09NRTJheUQyYnlrUURtamZZa1JZMkRJTnI5NUFfb2x3eWwwU1hpanpLdGpTTTBZN2FRNlgwRmVQbXRzY0ZleV9SaHVla2VYcE5HODg4MnNJQWw5YjctWWRyek05WGFJU3RzYk1jMlBMdzRhdkRrdVFjTzV0aHcwVGR0QTJEZw?oc=5"
     },
     {
       "title": "PD Edge Pod Episode 11: Diving into the Medicaid numbers with Colby Schaffer",
@@ -46,11 +56,454 @@
     {
       "source": "Adzuna",
       "role": "Actuarial Analyst",
+      "company": "Humana",
+      "location": "Tarrytown, Travis County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Pricing",
+        "Medicare"
+      ],
+      "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development and maintaining Part D risk score and quality network assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. Key responsibilities include assisting with emerging and future-year risk score forecasts, and assumptions development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate …",
+      "url": "https://www.adzuna.com/details/5991327052?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "Humana",
+      "location": "Concord, Merrimack County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Pricing",
+        "Medicare"
+      ],
+      "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development and maintaining Part D risk score and quality network assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. Key responsibilities include assisting with emerging and future-year risk score forecasts, and assumptions development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate …",
+      "url": "https://www.adzuna.com/land/ad/5991315109?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=6EDC66C4CE4233626116EF29D36332275BE695A7"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "Humana",
+      "location": "Concord, Merrimack County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Pricing",
+        "Medicare"
+      ],
+      "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development and maintaining Part D risk score and quality network assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. Key responsibilities include assisting with emerging and future-year risk score forecasts, and assumptions development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate …",
+      "url": "https://www.adzuna.com/land/ad/5991315109?se=boZZcePw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=6EDC66C4CE4233626116EF29D36332275BE695A7"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "Humana",
+      "location": "Concord, Merrimack County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Pricing",
+        "Medicare"
+      ],
+      "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development and maintaining Part D risk score and quality network assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. Key responsibilities include assisting with emerging and future-year risk score forecasts, and assumptions development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate …",
+      "url": "https://www.adzuna.com/land/ad/5991315109?se=XM4EcuPw8RGfdaIMp5WY0w&utm_medium=api&utm_source=75b5032a&v=6EDC66C4CE4233626116EF29D36332275BE695A7"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Employee Benefits Financial Analyst",
+      "company": "Wilshire Benefits Group, Inc.",
+      "location": "Troy, Oakland County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Job Description Job Description Description: \\n Are you a proactive and analytical professional with healthcare experience ready to make a significant impact through your efforts? Wilshire Benefits Group is seeking a dedicated contributor who will play a crucial role in delivering top-tier services to our valued clients. As an Employee Benefits Analyst, you will collaborate with our integrated team to quote, analyze, select, and understand strategic employee benefit packages. \\n What This Role …",
+      "url": "https://www.adzuna.com/land/ad/5991267269?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=30F73C6F98DFD080806CB1C2ED7F5E7BB495AB07"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Healthcare Trend & Analytics Consultant",
+      "company": "Elevance Health",
+      "location": "Uptown, Marion County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Trend & Analytics Business Analyst III (Actuarial Business Analyst III) Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office…",
+      "url": "https://www.adzuna.com/land/ad/5991160601?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=613830C92A214BC403BE99D3959B6A8E476818D5"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Healthcare Trend & Analytics Consultant",
+      "company": "Elevance Health",
+      "location": "Tampa, Hillsborough County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Trend & Analytics Business Analyst III (Actuarial Business Analyst III) Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office…",
+      "url": "https://www.adzuna.com/details/5991160462?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Healthcare Trend & Analytics Consultant",
+      "company": "Elevance Health",
+      "location": "Norfolk, Norfolk City",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Trend & Analytics Business Analyst III (Actuarial Business Analyst III) Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office…",
+      "url": "https://www.adzuna.com/details/5991068272?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Healthcare Trend & Analytics Consultant",
+      "company": "Elevance Health",
+      "location": "Norfolk, Norfolk City",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Anticipated End Date: 2026-12-11 Position Title: Healthcare Trend & Analytics Consultant Job Description: Trend & Analytics Business Analyst III (Actuarial Business Analyst III) Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workpl…",
+      "url": "https://www.adzuna.com/details/5990959305?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Healthcare Trend & Analytics Consultant",
+      "company": "Elevance Health",
+      "location": "Uptown, Marion County",
+      "market": "Health",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Trend & Analytics Business Analyst III (Actuarial Business Analyst III) Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office…",
+      "url": "https://www.adzuna.com/land/ad/5991160601?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=613830C92A214BC403BE99D3959B6A8E476818D5"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Saint Bernard, Hamilton County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991192729?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=59F705031037649B9C5F75C1D42A51BEE75BAAC8"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Mason, Warren County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991192725?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=9CB815A2D95B56BC595B3D5670CE9BC8E8C2B0D4"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Illinois Medical District, Chicago",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/details/5991175685?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Atlanta, Fulton County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991165301?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=0F8A1520AF0744356F5E8B03F14A73122E4182C2"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Wellston, Saint Louis County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991155088?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=F28DD56FF8033EB4F6489971A60B488DF56EC56D"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Waukesha, Waukesha County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991150376?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=D69C26F1CEF6BA0018C7F029CE829FCA0D8C1BDC"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Pico Heights, Los Angeles County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991080741?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=E3B3AED39BBA034E7EADF751836B31AC236E8A6A"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Waldon, Contra Costa County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991080740?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=6862970555618D98ADFA47CE43FC100051FA0B9F"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Norfolk, Norfolk City",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/details/5991068268?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Atlanta, Fulton County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Anticipated End Date: 2026-12-17 Position Title: Actuarial Analyst I Job Description: Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a…",
+      "url": "https://www.adzuna.com/details/5990971213?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Atlanta, Fulton County",
+      "market": "Life",
+      "posted": "2026-12-04",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/details/5990450694?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Saint Bernard, Hamilton County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991192729?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=59F705031037649B9C5F75C1D42A51BEE75BAAC8"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Mason, Warren County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991192725?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=9CB815A2D95B56BC595B3D5670CE9BC8E8C2B0D4"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Atlanta, Fulton County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991165301?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=0F8A1520AF0744356F5E8B03F14A73122E4182C2"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Wellston, Saint Louis County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991155088?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=F28DD56FF8033EB4F6489971A60B488DF56EC56D"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Waukesha, Waukesha County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991150376?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=D69C26F1CEF6BA0018C7F029CE829FCA0D8C1BDC"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Pico Heights, Los Angeles County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991080741?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=E3B3AED39BBA034E7EADF751836B31AC236E8A6A"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Elevance Health",
+      "location": "Waldon, Contra Costa County",
+      "market": "Life",
+      "posted": "2026-12-05",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual …",
+      "url": "https://www.adzuna.com/land/ad/5991080740?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=6862970555618D98ADFA47CE43FC100051FA0B9F"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Data Analyst",
+      "company": "ValueMomentum, Inc.",
+      "location": "Vets Row, Peoria County",
+      "market": "Actuarial",
+      "posted": "2026-12-04",
+      "postedAgeDays": 1,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "At ValueMomentum’s Engineering Centre, we are a team of passionate engineers who thrive on tackling complex business challenges with innovative solutions while transforming the P&C insurance value chain. We achieve this through strong engineering foundation and continuously refining our processes, methodologies, tools, agile delivery teams, and core engineering archetypes. Our core expertise lies in six key areas: Cloud Engineering, Application Engineering, Data Engineering, Core Engineering, Q…",
+      "url": "https://www.adzuna.com/details/5989980691?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
       "company": "GuideWell",
       "location": "US",
       "market": "Health",
       "posted": "2026-12-04",
-      "postedAgeDays": 0,
+      "postedAgeDays": 1,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -67,7 +520,7 @@
       "location": "Somerville, Middlesex County",
       "market": "Health",
       "posted": "2026-12-04",
-      "postedAgeDays": 0,
+      "postedAgeDays": 1,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -77,12 +530,28 @@
     },
     {
       "source": "Adzuna",
+      "role": "Actuarial Business Analyst I",
+      "company": "American National Insurance Company",
+      "location": "League City, Galveston County",
+      "market": "Life",
+      "posted": "2026-12-04",
+      "postedAgeDays": 1,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Annuity"
+      ],
+      "summary": "Join our Annuity Product Development team in League City, TX, and become part of one of our annuity agile train teams . In this role, you'll provide system, procedural, and production support to the Actuarial Product Development department , helping bring annuity products to life through every stage of development and maintenance , from systems and testing to documentation, procedures, and production activities. You'll work side by side with actuarial professionals and cross-functional partners…",
+      "url": "https://www.adzuna.com/details/5990067086?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
       "role": "Actuarial Analyst",
       "company": "Incline P&C Group",
       "location": "Austin, Travis County",
       "market": "Pricing/Reserving",
       "posted": "2026-12-04",
-      "postedAgeDays": 0,
+      "postedAgeDays": 1,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -100,7 +569,7 @@
       "location": "Minneapolis, Hennepin County",
       "market": "Actuarial",
       "posted": "2026-12-03",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -115,13 +584,13 @@
       "location": "Talcott Village, Hartford County",
       "market": "Actuarial",
       "posted": "2026-12-03",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst - AS08CE We're determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals - and to help others accomplish theirs, too. Join our team as we help shape the future. Description of the Position: This position provides key support for the Spectrum Actuarial team's goals and initiatives and offers opportunities for exposure to a wide range of actuarial work a…",
-      "url": "https://www.adzuna.com/land/ad/5987979980?se=tGXSSR3w8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=661EABA90FB036F7EEBAC7E8EF7CC1158E2EFC9D"
+      "url": "https://www.adzuna.com/land/ad/5987979980?se=akDdbuPw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=661EABA90FB036F7EEBAC7E8EF7CC1158E2EFC9D"
     },
     {
       "source": "Adzuna",
@@ -130,7 +599,7 @@
       "location": "Hartford, Hartford County",
       "market": "Actuarial",
       "posted": "2026-12-03",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -140,96 +609,65 @@
     },
     {
       "source": "Adzuna",
-      "role": "Actuarial Analyst - Multiple Locations",
-      "company": "UnitedHealth Group",
-      "location": "Eden Prairie, Hennepin County",
-      "market": "Health",
-      "posted": "2026-12-03",
-      "postedAgeDays": 1,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Requisition number: 2380050 Job category: Actuarial Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the …",
-      "url": "https://www.adzuna.com/land/ad/5988054912?se=tGXSSR3w8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=A4EFCA4700BDE617423D556C2B27EFC581D9C8AB"
-    },
-    {
-      "source": "Adzuna",
       "role": "Actuarial Analyst I (Hybrid)",
       "company": "CareFirst",
       "location": "Druid, Baltimore",
       "market": "Actuarial",
       "posted": "2026-12-02",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Resp & Qualifications PURPOSE: The Actuarial Analyst I will perform individual project tasks as requested, execute calculations of moderate complexity, and understand concepts of actuarial analysis that are of varying complexity. The incumbent is responsible for utilizing various sources to procure data and then turning that data into meaningful information, as well as fulfilling ad hoc requests. ESSENTIAL FUNCTIONS: Reviews and organizes actuarial and operational data for use in a variety of …",
-      "url": "https://www.adzuna.com/land/ad/5986275854?se=tGXSSR3w8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=4F6240C72C6A08497D6F36631105882190357810"
+      "url": "https://www.adzuna.com/land/ad/5986275854?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=4F6240C72C6A08497D6F36631105882190357810"
     },
     {
       "source": "Adzuna",
-      "role": "Actuarial Business Analyst I",
-      "company": "American National",
-      "location": "League City, Galveston County",
-      "market": "Life",
-      "posted": "2026-12-02",
-      "postedAgeDays": 2,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Annuity"
-      ],
-      "summary": "Join our Annuity Product Development team in League City, TX, and become part of one of our annuity agile train teams. In this role, you'll provide system, procedural, and production support to the Actuarial Product Development department, helping bring annuity products to life through every stage of development and maintenance, from systems and testing to documentation, procedures, and production activities. You'll work side by side with actuarial professionals and cross-functional partners an…",
-      "url": "https://www.adzuna.com/details/5985728632?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Kaiser Permanente",
-      "location": "Pasadena, Los Angeles County",
-      "market": "Life",
-      "posted": "2026-11-29",
-      "postedAgeDays": 5,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Valuation"
-      ],
-      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
-      "url": "https://www.adzuna.com/land/ad/5982609005?se=tGXSSR3w8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=05048FCCEBE4D58198F5BFFE3D43AF1C53A6C782"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Kaiser Permanente",
-      "location": "Pasadena, Los Angeles County",
-      "market": "Life",
-      "posted": "2026-11-29",
-      "postedAgeDays": 5,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Valuation"
-      ],
-      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
-      "url": "https://www.adzuna.com/land/ad/5982609005?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=05048FCCEBE4D58198F5BFFE3D43AF1C53A6C782"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Atlanta, Fulton County",
-      "market": "Life",
-      "posted": "2026-11-27",
-      "postedAgeDays": 6,
+      "role": "Actuarial Analyst I (Hybrid)",
+      "company": "CareFirst",
+      "location": "Highlandtown, Baltimore",
+      "market": "Actuarial",
+      "posted": "2026-12-01",
+      "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/details/5981296773?utm_medium=api&utm_source=75b5032a"
+      "summary": "Resp & Qualifications PURPOSE: The Actuarial Analyst I will perform individual project tasks as requested, execute calculations of moderate complexity, and understand concepts of actuarial analysis that are of varying complexity. The incumbent is responsible for utilizing various sources to procure data and then turning that data into meaningful information, as well as fulfilling ad hoc requests. ESSENTIAL FUNCTIONS: Reviews and organizes actuarial and operational data for use in a variety of a…",
+      "url": "https://www.adzuna.com/details/5984410777?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Kaiser Permanente",
+      "location": "Pasadena, Los Angeles County",
+      "market": "Life",
+      "posted": "2026-11-29",
+      "postedAgeDays": 6,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Valuation"
+      ],
+      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
+      "url": "https://www.adzuna.com/land/ad/5982609005?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=05048FCCEBE4D58198F5BFFE3D43AF1C53A6C782"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Kaiser Permanente",
+      "location": "Pasadena, Los Angeles County",
+      "market": "Life",
+      "posted": "2026-11-29",
+      "postedAgeDays": 6,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Valuation"
+      ],
+      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
+      "url": "https://www.adzuna.com/land/ad/5982609005?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=05048FCCEBE4D58198F5BFFE3D43AF1C53A6C782"
     },
     {
       "source": "Adzuna",
@@ -238,7 +676,7 @@
       "location": "US",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -254,14 +692,14 @@
       "location": "Alameda Pt, Alameda County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
         "Valuation"
       ],
       "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
-      "url": "https://www.adzuna.com/land/ad/5980695319?se=tGXSSR3w8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=F11B966B6A9E51BE0C0E81D773A03FAB529F0E63"
+      "url": "https://www.adzuna.com/land/ad/5980695319?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=F11B966B6A9E51BE0C0E81D773A03FAB529F0E63"
     },
     {
       "source": "Adzuna",
@@ -270,7 +708,7 @@
       "location": "Pasadena, Los Angeles County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -286,14 +724,14 @@
       "location": "Alameda Pt, Alameda County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
         "Valuation"
       ],
       "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
-      "url": "https://www.adzuna.com/land/ad/5980695319?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=F11B966B6A9E51BE0C0E81D773A03FAB529F0E63"
+      "url": "https://www.adzuna.com/land/ad/5980695319?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=F11B966B6A9E51BE0C0E81D773A03FAB529F0E63"
     },
     {
       "source": "Adzuna",
@@ -302,45 +740,30 @@
       "location": "Alameda Pt, Alameda County",
       "market": "Life",
       "posted": "2026-11-27",
-      "postedAgeDays": 7,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Valuation"
-      ],
-      "summary": "Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing resources, information, and knowledge with coworkers and …",
-      "url": "https://www.adzuna.com/land/ad/5980695332?se=tGXSSR3w8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=B6D0D168DE3962C028B784DB4D2191AC1C799FAB"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst II",
-      "company": "Kaiser Permanente",
-      "location": "Alameda Pt, Alameda County",
-      "market": "Life",
-      "posted": "2026-11-27",
-      "postedAgeDays": 7,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Valuation"
-      ],
-      "summary": "Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing resources, information, and knowledge with coworkers and …",
-      "url": "https://www.adzuna.com/land/ad/5980695332?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=B6D0D168DE3962C028B784DB4D2191AC1C799FAB"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Health Consulting Actuarial Analyst- NY- College Program 2027",
-      "company": "Marsh McLennan",
-      "location": "US",
-      "market": "Health",
-      "posted": "2026-11-26",
       "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
-        "R"
+        "R",
+        "Valuation"
       ],
-      "summary": "Company: Marsh Description: Marsh -we believe in building brighter futures by redefining the world of work, reshaping retirement and investment outcomes, and unlocking real health and well-being. Marsh more than 25,000 employees are based in 44 countries and the firm operates in over 130 countries. THE POSITION: Health Consulting Actuarial Analyst Marsh US Health consultants deliver disciplined, consistent approaches, to benchmarking, data analytics, financial management, marketing, compliance …",
-      "url": "https://www.adzuna.com/details/5979548061?utm_medium=api&utm_source=75b5032a"
+      "summary": "Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing resources, information, and knowledge with coworkers and …",
+      "url": "https://www.adzuna.com/land/ad/5980695332?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=B6D0D168DE3962C028B784DB4D2191AC1C799FAB"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst II",
+      "company": "Kaiser Permanente",
+      "location": "Alameda Pt, Alameda County",
+      "market": "Life",
+      "posted": "2026-11-27",
+      "postedAgeDays": 8,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Valuation"
+      ],
+      "summary": "Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing resources, information, and knowledge with coworkers and …",
+      "url": "https://www.adzuna.com/land/ad/5980695332?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=B6D0D168DE3962C028B784DB4D2191AC1C799FAB"
     },
     {
       "source": "Adzuna",
@@ -349,7 +772,7 @@
       "location": "Arlington, Arlington County",
       "market": "Life",
       "posted": "2026-11-26",
-      "postedAgeDays": 8,
+      "postedAgeDays": 9,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -368,7 +791,7 @@
       "location": "New Jersey, US",
       "market": "Pricing/Reserving",
       "posted": "2026-11-26",
-      "postedAgeDays": 8,
+      "postedAgeDays": 9,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -385,7 +808,7 @@
       "location": "Oakland, Alameda County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -401,7 +824,7 @@
       "location": "Oakland, Alameda County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -417,13 +840,13 @@
       "location": "Mason, Warren County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978384004?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=E53BD6B8756B1EFD30B7FB52DAD9278FDB7C677C"
+      "url": "https://www.adzuna.com/land/ad/5978384004?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=E53BD6B8756B1EFD30B7FB52DAD9278FDB7C677C"
     },
     {
       "source": "Adzuna",
@@ -432,7 +855,7 @@
       "location": "Illinois Medical District, Chicago",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -447,13 +870,13 @@
       "location": "Atlanta, Fulton County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978368683?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=7F655A38E1B4B1C6C67B0E24AC5823EAB2684F5C"
+      "url": "https://www.adzuna.com/land/ad/5978368683?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=7F655A38E1B4B1C6C67B0E24AC5823EAB2684F5C"
     },
     {
       "source": "Adzuna",
@@ -462,13 +885,13 @@
       "location": "Wellston, Saint Louis County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978365807?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=57E7661EC608E4BD42CCECA9758EE5C07143EE2D"
+      "url": "https://www.adzuna.com/land/ad/5978365807?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=57E7661EC608E4BD42CCECA9758EE5C07143EE2D"
     },
     {
       "source": "Adzuna",
@@ -477,13 +900,13 @@
       "location": "Uptown, Marion County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978362778?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=2F8BA831011C6078D7DF47EAADB88F85C0115E69"
+      "url": "https://www.adzuna.com/land/ad/5978362778?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=2F8BA831011C6078D7DF47EAADB88F85C0115E69"
     },
     {
       "source": "Adzuna",
@@ -492,7 +915,7 @@
       "location": "Tallahassee, Leon County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -507,13 +930,13 @@
       "location": "Waukesha, Waukesha County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978347013?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=7A519107AEED0D0C2534DC451F73038934B9332D"
+      "url": "https://www.adzuna.com/land/ad/5978347013?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=7A519107AEED0D0C2534DC451F73038934B9332D"
     },
     {
       "source": "Adzuna",
@@ -522,13 +945,13 @@
       "location": "Strathmoor Manor, Jefferson County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978343779?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=D3F2133C7EC678ADAE1D0591960302A1905121BE"
+      "url": "https://www.adzuna.com/land/ad/5978343779?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=D3F2133C7EC678ADAE1D0591960302A1905121BE"
     },
     {
       "source": "Adzuna",
@@ -537,13 +960,13 @@
       "location": "Glendale, Denver",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978321172?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=B12195D8EE5B7E7DA05D287382DFDD6F8B1ED29C"
+      "url": "https://www.adzuna.com/land/ad/5978321172?se=7Nlhb-Pw8RGd66TepZIIPg&utm_medium=api&utm_source=75b5032a&v=B12195D8EE5B7E7DA05D287382DFDD6F8B1ED29C"
     },
     {
       "source": "Adzuna",
@@ -552,7 +975,7 @@
       "location": "Capitol, Richmond",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -567,7 +990,7 @@
       "location": "Norfolk, Norfolk City",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -582,7 +1005,7 @@
       "location": "Indianapolis, Marion County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -597,13 +1020,13 @@
       "location": "Mason, Warren County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978384004?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=E53BD6B8756B1EFD30B7FB52DAD9278FDB7C677C"
+      "url": "https://www.adzuna.com/land/ad/5978384004?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=E53BD6B8756B1EFD30B7FB52DAD9278FDB7C677C"
     },
     {
       "source": "Adzuna",
@@ -612,13 +1035,13 @@
       "location": "Atlanta, Fulton County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978368683?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=7F655A38E1B4B1C6C67B0E24AC5823EAB2684F5C"
+      "url": "https://www.adzuna.com/land/ad/5978368683?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=7F655A38E1B4B1C6C67B0E24AC5823EAB2684F5C"
     },
     {
       "source": "Adzuna",
@@ -627,13 +1050,13 @@
       "location": "Wellston, Saint Louis County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978365807?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=57E7661EC608E4BD42CCECA9758EE5C07143EE2D"
+      "url": "https://www.adzuna.com/land/ad/5978365807?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=57E7661EC608E4BD42CCECA9758EE5C07143EE2D"
     },
     {
       "source": "Adzuna",
@@ -642,13 +1065,13 @@
       "location": "Uptown, Marion County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978362778?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=2F8BA831011C6078D7DF47EAADB88F85C0115E69"
+      "url": "https://www.adzuna.com/land/ad/5978362778?se=xGttcuPw8RGfDcSSeTxIcg&utm_medium=api&utm_source=75b5032a&v=2F8BA831011C6078D7DF47EAADB88F85C0115E69"
     },
     {
       "source": "Adzuna",
@@ -657,13 +1080,13 @@
       "location": "Waukesha, Waukesha County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978347013?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=7A519107AEED0D0C2534DC451F73038934B9332D"
+      "url": "https://www.adzuna.com/land/ad/5978347013?se=VFrGcuPw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=7A519107AEED0D0C2534DC451F73038934B9332D"
     },
     {
       "source": "Adzuna",
@@ -672,13 +1095,13 @@
       "location": "Strathmoor Manor, Jefferson County",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978343779?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=D3F2133C7EC678ADAE1D0591960302A1905121BE"
+      "url": "https://www.adzuna.com/land/ad/5978343779?se=VFrGcuPw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=D3F2133C7EC678ADAE1D0591960302A1905121BE"
     },
     {
       "source": "Adzuna",
@@ -687,13 +1110,13 @@
       "location": "Glendale, Denver",
       "market": "Life",
       "posted": "2026-11-25",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Actuarial Analyst III Anticipated job Posting End Date: 12/7/2026 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Plea…",
-      "url": "https://www.adzuna.com/land/ad/5978321172?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=B12195D8EE5B7E7DA05D287382DFDD6F8B1ED29C"
+      "url": "https://www.adzuna.com/land/ad/5978321172?se=VFrGcuPw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=B12195D8EE5B7E7DA05D287382DFDD6F8B1ED29C"
     },
     {
       "source": "Adzuna",
@@ -702,7 +1125,7 @@
       "location": "Peck Slip, Manhattan",
       "market": "Pricing/Reserving",
       "posted": "2026-11-24",
-      "postedAgeDays": 10,
+      "postedAgeDays": 11,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -719,7 +1142,7 @@
       "location": "Pasadena, Los Angeles County",
       "market": "Health",
       "posted": "2026-11-22",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -727,7 +1150,7 @@
         "ACA"
       ],
       "summary": "Candidates must have passed at least 4 actuarial exams toward an ASA or ACAS certification to be considered. Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development…",
-      "url": "https://www.adzuna.com/land/ad/5975017962?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=4C4631DA21A9B0902AE58A40BA1A0D33BF3A03B0"
+      "url": "https://www.adzuna.com/land/ad/5975017962?se=RjPMb-Pw8RGfdaIMp5WY0w&utm_medium=api&utm_source=75b5032a&v=4C4631DA21A9B0902AE58A40BA1A0D33BF3A03B0"
     },
     {
       "source": "Adzuna",
@@ -736,7 +1159,7 @@
       "location": "Pasadena, Los Angeles County",
       "market": "Health",
       "posted": "2026-11-22",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -744,247 +1167,7 @@
         "ACA"
       ],
       "summary": "Candidates must have passed at least 4 actuarial exams toward an ASA or ACAS certification to be considered. Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development…",
-      "url": "https://www.adzuna.com/land/ad/5975017962?se=FglJXx3w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=4C4631DA21A9B0902AE58A40BA1A0D33BF3A03B0"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Strathmoor Manor, Jefferson County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974148710?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=ADE32466FDCDE56C81958533A8E5944BF6EC9B33"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Mason, Warren County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974124518?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=1D8824804F42E91CB328061AD66AF292F3A2E7A8"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Uptown, Marion County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974111843?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=9A19927B07BDECA74B8A85CB76C853198C4B70BF"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Atlanta, Fulton County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974111620?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=DA252E6208614776AC32A85965566DA50E47BFE9"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Wellston, Saint Louis County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974109375?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=97259427DC78323ECA0FD72229511C05CE0E8857"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Waukesha, Waukesha County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974101549?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=9788B84CB866073454B9216F2C5365101EDA7FBC"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Pico Heights, Los Angeles County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974055579?se=ZO0uTB3w8RGIcuhQ5mYYug&utm_medium=api&utm_source=75b5032a&v=E1B83F53CC332786E1CAD27BF2F6D590973EB775"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Capitol, Richmond",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/details/5974039413?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Norfolk, Norfolk City",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/details/5974039408?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Strathmoor Manor, Jefferson County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974148710?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=ADE32466FDCDE56C81958533A8E5944BF6EC9B33"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Mason, Warren County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974124518?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=1D8824804F42E91CB328061AD66AF292F3A2E7A8"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Uptown, Marion County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974111843?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=9A19927B07BDECA74B8A85CB76C853198C4B70BF"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Atlanta, Fulton County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974111620?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=DA252E6208614776AC32A85965566DA50E47BFE9"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Wellston, Saint Louis County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974109375?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=97259427DC78323ECA0FD72229511C05CE0E8857"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Waukesha, Waukesha County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974101549?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=9788B84CB866073454B9216F2C5365101EDA7FBC"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst I",
-      "company": "Elevance Health",
-      "location": "Pico Heights, Los Angeles County",
-      "market": "Life",
-      "posted": "2026-11-21",
-      "postedAgeDays": 13,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst I Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office Please note that per our policy on hybrid/virtual w…",
-      "url": "https://www.adzuna.com/land/ad/5974055579?se=YJ3MYR3w8RGbQ8JRn7YwDA&utm_medium=api&utm_source=75b5032a&v=E1B83F53CC332786E1CAD27BF2F6D590973EB775"
+      "url": "https://www.adzuna.com/land/ad/5975017962?se=VFrGcuPw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=75b5032a&v=4C4631DA21A9B0902AE58A40BA1A0D33BF3A03B0"
     },
     {
       "source": "Adzuna",
@@ -993,7 +1176,7 @@
       "location": "Carnegie, Caddo County",
       "market": "Pricing/Reserving",
       "posted": "2026-11-21",
-      "postedAgeDays": 13,
+      "postedAgeDays": 14,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1001,23 +1184,6 @@
       ],
       "summary": "Primary Purpose: We are seeking a curious, collaborative, and business-minded Actuarial Analyst to join our Actuarial Pricing and Product Development team. This position will use data, technology, and actuarial methods to help guide pricing, product, and risk management decisions across our property and casualty insurance business. The ideal candidate enjoys solving complex problems, explaining analytical findings in clear business language, and working with people across the organization. This…",
       "url": "https://www.adzuna.com/details/5973581345?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst II",
-      "company": "KAISER",
-      "location": "Pasadena, Los Angeles County",
-      "market": "Health",
-      "posted": "2026-11-20",
-      "postedAgeDays": 14,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Valuation",
-        "ACA"
-      ],
-      "summary": "Candidates must have passed at least 4 actuarial exams toward an ASA or ACAS certification to be considered. Job Summary: This individual contributor is primarily responsible for providing support for researching and determining the likelihood of financial risk to the organization, reviewing actuarial documentation for accuracy, supporting product line evaluation and actuarial modeling, and supporting financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development …",
-      "url": "https://www.adzuna.com/details/5972772716?utm_medium=api&utm_source=75b5032a"
     }
   ],
   "jobSearchLinks": [
