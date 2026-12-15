@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:48:40+00:00",
+  "generatedAt": "2026-12-15T09:02:00+00:00",
   "news": [
     {
       "title": "Quantum Sundays |95⟩ Healthcare Providers and Payors — Quantum Computing Across the Economics and… - Medium",
@@ -35,165 +35,18 @@
   "jobs": [
     {
       "source": "Adzuna",
-      "role": "Actuarial Analyst",
-      "company": "Arkansas Blue Cross",
-      "location": "US",
-      "market": "Life",
-      "posted": "2026-12-13",
-      "postedAgeDays": 0,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "SAS",
-        "Pricing",
-        "Reserving",
-        "Risk Adjustment",
-        "Reinsurance"
-      ],
-      "summary": "To learn more about Arkansas Blue Cross and Blue Shield Hiring Policies, please click here . Job Summary The Actuarial Analyst is responsible for Actuarial Services related to enterprise products which include but are not limited to pricing, reserving, forecasting, risk adjustment, reinsurance and product development. Requirements EDUCATION Bachelor's degree in Mathematics, Actuarial Science, Statistics, Economics, Computer Science, Business or other quantitative field. Two (2) actuarial exams …",
-      "url": "https://www.adzuna.com/details/6002338573?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst II- Reserving",
-      "company": "GAINSCO",
-      "location": "US",
-      "market": "Pricing/Reserving",
-      "posted": "2026-12-12",
-      "postedAgeDays": 1,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Access",
-        "Reserving"
-      ],
-      "summary": "About GAINSCO Founded in 1978, GAINSCO offers property and casualty insurance with an emphasis on non-standard personal auto policies. It serves drivers nationwide by providing minimum-limits personal auto coverage, making insurance more accessible to a broader market. In 2020, GAINSCO, Inc. and its subsidiaries were acquired, making a significant milestone that strengthened GAINSCO’s ability to grow and expand its reach in the personal auto industry market while continuing to build on its deca…",
-      "url": "https://www.adzuna.com/details/6001146916?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst III",
-      "company": "Elevance Health",
-      "location": "Indianapolis, Marion County",
-      "market": "Life",
-      "posted": "2026-12-10",
-      "postedAgeDays": 3,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst III Anticipated job Posting End Date: 01/04/2027 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Ple…",
-      "url": "https://www.adzuna.com/details/5998965630?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial and Insurance Data Analyst",
-      "company": "Utica First Insurance Company",
-      "location": "Oriskany, Oneida County",
-      "market": "Pricing/Reserving",
-      "posted": "2026-12-10",
-      "postedAgeDays": 3,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Pricing"
-      ],
-      "summary": "The Actuarial and Insurance Data Analyst will support the Product and Pricing team by building and maintaining necessary data sets used in pricing indications, reserve analyses, statistical modeling initiatives and internal data and analytics reporting. You will reconcile and validate data used in the reports to financial statements and understand where data quality requires improvement. The role requires strong analytical thinking, and familiarity with insurance data and systems. Reports To: V…",
-      "url": "https://www.adzuna.com/details/5997924138?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst - M&L General Liability",
-      "company": "The Hartford",
-      "location": "Talcott Village, Hartford County",
-      "market": "Pricing/Reserving",
-      "posted": "2026-12-09",
-      "postedAgeDays": 4,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Pricing"
-      ],
-      "summary": "Actuarial Analyst - AS08CE We're determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals - and to help others accomplish theirs, too. Join our team as we help shape the future. This position plays a key role for the General Liability LOB Actuarial team and will be supporting the pricing model and rate indications for the GL line of business. The candidate will have th…",
-      "url": "https://www.adzuna.com/land/ad/5996025287?se=CI7I3mj38RGSCe0hnxOY1A&utm_medium=api&utm_source=75b5032a&v=235EC29086B0C5A52D49D000A7FFB093A97EC84C"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst",
-      "company": "Delos Insurance Solutions",
-      "location": "Tenderloin, San Francisco",
-      "market": "Actuarial",
-      "posted": "2026-12-08",
-      "postedAgeDays": 5,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "Excel",
-        "R"
-      ],
-      "summary": "About Delos Insurance Solutions Delos Insurance Solutions is a technology-driven insurance company specializing in the Excess & Surplus (E&S) market. By leveraging innovative technology, automation, and data-driven insights, we’re transforming how complex property risks are evaluated and underwritten. As we continue to grow and expand into new markets, we remain committed to operational excellence, regulatory compliance, and delivering innovative insurance solutions. Position Overview Delos is …",
-      "url": "https://www.adzuna.com/details/5995420688?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst - Experience Analysis",
-      "company": "SCOR",
-      "location": "Charlotte, Mecklenburg County",
-      "market": "Health",
-      "posted": "2026-12-09",
-      "postedAgeDays": 5,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R",
-        "Claims",
-        "Reinsurance"
-      ],
-      "summary": "Description This position is part of the US Experience Analysis department, which produces experience studies and analysis using internal and external data. A key goal of the department’s work is to identify and share key findings and insights about claims and persistency experience, and developing updates to best estimate assumptions or support other organizational needs as needed. This position exists to help evaluate data from life reinsurance customers, as well as from the company’s own dat…",
-      "url": "https://www.adzuna.com/details/5995536967?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
       "role": "Data Analyst",
       "company": "ValueMomentum, Inc.",
       "location": "Vets Row, Peoria County",
       "market": "Actuarial",
       "posted": "2026-12-04",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "At ValueMomentum’s Engineering Centre, we are a team of passionate engineers who thrive on tackling complex business challenges with innovative solutions while transforming the P&C insurance value chain. We achieve this through strong engineering foundation and continuously refining our processes, methodologies, tools, agile delivery teams, and core engineering archetypes. Our core expertise lies in six key areas: Cloud Engineering, Application Engineering, Data Engineering, Core Engineering, Q…",
-      "url": "https://www.adzuna.com/land/ad/5989980691?se=CI7I3mj38RGSCe0hnxOY1A&utm_medium=api&utm_source=75b5032a&v=A870AA3D774E081FF6E90C23EE20FF7740E6A2C7"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Data Analyst",
-      "company": "ValueMomentum, Inc.",
-      "location": "Vets Row, Peoria County",
-      "market": "Actuarial",
-      "posted": "2026-12-04",
-      "postedAgeDays": 9,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "At ValueMomentum’s Engineering Centre, we are a team of passionate engineers who thrive on tackling complex business challenges with innovative solutions while transforming the P&C insurance value chain. We achieve this through strong engineering foundation and continuously refining our processes, methodologies, tools, agile delivery teams, and core engineering archetypes. Our core expertise lies in six key areas: Cloud Engineering, Application Engineering, Data Engineering, Core Engineering, Q…",
-      "url": "https://www.adzuna.com/land/ad/5989980691?se=ktfz32j38RGSCe0hnxOY1A&utm_medium=api&utm_source=75b5032a&v=A870AA3D774E081FF6E90C23EE20FF7740E6A2C7"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Data Analyst",
-      "company": "ValueMomentum, Inc.",
-      "location": "Vets Row, Peoria County",
-      "market": "Actuarial",
-      "posted": "2026-12-04",
-      "postedAgeDays": 9,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "At ValueMomentum’s Engineering Centre, we are a team of passionate engineers who thrive on tackling complex business challenges with innovative solutions while transforming the P&C insurance value chain. We achieve this through strong engineering foundation and continuously refining our processes, methodologies, tools, agile delivery teams, and core engineering archetypes. Our core expertise lies in six key areas: Cloud Engineering, Application Engineering, Data Engineering, Core Engineering, Q…",
-      "url": "https://www.adzuna.com/land/ad/5989980691?se=fMGS4Gj38RGj6o5JssM-ew&utm_medium=api&utm_source=75b5032a&v=A870AA3D774E081FF6E90C23EE20FF7740E6A2C7"
+      "url": "https://www.adzuna.com/land/ad/5989980691?se=nmJxMWb48RGZ-NEqdcbBeg&utm_medium=api&utm_source=75b5032a&v=A870AA3D774E081FF6E90C23EE20FF7740E6A2C7"
     },
     {
       "source": "Adzuna",
@@ -202,7 +55,7 @@
       "location": "Somerville, Middlesex County",
       "market": "Health",
       "posted": "2026-12-04",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -212,42 +65,12 @@
     },
     {
       "source": "Adzuna",
-      "role": "Actuarial Analyst - Small Business Spectrum",
-      "company": "The Hartford",
-      "location": "Talcott Village, Hartford County",
-      "market": "Actuarial",
-      "posted": "2026-12-03",
-      "postedAgeDays": 10,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst - AS08CE We're determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals - and to help others accomplish theirs, too. Join our team as we help shape the future. Description of the Position: This position provides key support for the Spectrum Actuarial team's goals and initiatives and offers opportunities for exposure to a wide range of actuarial work a…",
-      "url": "https://www.adzuna.com/land/ad/5987979980?se=cn1f32j38RGj6o5JssM-ew&utm_medium=api&utm_source=75b5032a&v=661EABA90FB036F7EEBAC7E8EF7CC1158E2EFC9D"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst - Small Business Spectrum",
-      "company": "The Hartford",
-      "location": "Hartford, Hartford County",
-      "market": "Actuarial",
-      "posted": "2026-12-03",
-      "postedAgeDays": 10,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst - AS08CE We’re determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals – and to help others accomplish theirs, too. Join our team as we help shape the future. Description of the Position: This position provides key support for the Spectrum Actuarial team’s goals and initiatives and offers opportunities for exposure to a wide range of actuarial work a…",
-      "url": "https://www.adzuna.com/details/5987559675?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
       "role": "Actuarial Analyst",
       "company": "Incline P&C Group",
       "location": "Austin, Travis County",
       "market": "Pricing/Reserving",
       "posted": "2026-12-04",
-      "postedAgeDays": 10,
+      "postedAgeDays": 11,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -265,7 +88,7 @@
       "location": "Minneapolis, Hennepin County",
       "market": "Actuarial",
       "posted": "2026-12-03",
-      "postedAgeDays": 11,
+      "postedAgeDays": 12,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -275,18 +98,33 @@
     },
     {
       "source": "Adzuna",
-      "role": "Actuarial Analyst I (Hybrid)",
-      "company": "CareFirst",
-      "location": "Druid, Baltimore",
+      "role": "Actuarial Analyst - Small Business Spectrum",
+      "company": "The Hartford",
+      "location": "Talcott Village, Hartford County",
       "market": "Actuarial",
-      "posted": "2026-12-02",
-      "postedAgeDays": 11,
+      "posted": "2026-12-03",
+      "postedAgeDays": 12,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
-      "summary": "Resp & Qualifications PURPOSE: The Actuarial Analyst I will perform individual project tasks as requested, execute calculations of moderate complexity, and understand concepts of actuarial analysis that are of varying complexity. The incumbent is responsible for utilizing various sources to procure data and then turning that data into meaningful information, as well as fulfilling ad hoc requests. ESSENTIAL FUNCTIONS: Reviews and organizes actuarial and operational data for use in a variety of …",
-      "url": "https://www.adzuna.com/land/ad/5986275854?se=cn1f32j38RGj6o5JssM-ew&utm_medium=api&utm_source=75b5032a&v=4F6240C72C6A08497D6F36631105882190357810"
+      "summary": "Actuarial Analyst - AS08CE We're determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals - and to help others accomplish theirs, too. Join our team as we help shape the future. Description of the Position: This position provides key support for the Spectrum Actuarial team's goals and initiatives and offers opportunities for exposure to a wide range of actuarial work a…",
+      "url": "https://www.adzuna.com/land/ad/5987979980?se=nmJxMWb48RGZ-NEqdcbBeg&utm_medium=api&utm_source=75b5032a&v=661EABA90FB036F7EEBAC7E8EF7CC1158E2EFC9D"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst - Small Business Spectrum",
+      "company": "The Hartford",
+      "location": "Hartford, Hartford County",
+      "market": "Actuarial",
+      "posted": "2026-12-03",
+      "postedAgeDays": 12,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst - AS08CE We’re determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals – and to help others accomplish theirs, too. Join our team as we help shape the future. Description of the Position: This position provides key support for the Spectrum Actuarial team’s goals and initiatives and offers opportunities for exposure to a wide range of actuarial work a…",
+      "url": "https://www.adzuna.com/details/5987559675?utm_medium=api&utm_source=75b5032a"
     },
     {
       "source": "Adzuna",
@@ -295,7 +133,7 @@
       "location": "West Raleigh, Raleigh",
       "market": "Health",
       "posted": "2026-12-02",
-      "postedAgeDays": 11,
+      "postedAgeDays": 12,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -303,7 +141,22 @@
         "Reserving"
       ],
       "summary": "Support the actuarial function in valuing reserves for U.S. mortgage insurance products. Apply reserving techniques, analyze quarterly loss reserves, monitor and update models, and explain trends in claims, delinquent loans, borrower behavior, and foreclosure processes to stakeholders. Prepare communications and maintain documentation supporting a transparent reserving process. Value reserves for U.S. mortgage insurance product lines using actuarial reserving techniques. Conduct quarterly loss …",
-      "url": "https://www.adzuna.com/land/ad/5986633279?se=cn1f32j38RGj6o5JssM-ew&utm_medium=api&utm_source=75b5032a&v=2358A8C643236D7A53ADB63A2FBC68974C4AA939"
+      "url": "https://www.adzuna.com/land/ad/5986633279?se=nmJxMWb48RGZ-NEqdcbBeg&utm_medium=api&utm_source=75b5032a&v=2358A8C643236D7A53ADB63A2FBC68974C4AA939"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I (Hybrid)",
+      "company": "CareFirst",
+      "location": "Druid, Baltimore",
+      "market": "Actuarial",
+      "posted": "2026-12-02",
+      "postedAgeDays": 13,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Resp & Qualifications PURPOSE: The Actuarial Analyst I will perform individual project tasks as requested, execute calculations of moderate complexity, and understand concepts of actuarial analysis that are of varying complexity. The incumbent is responsible for utilizing various sources to procure data and then turning that data into meaningful information, as well as fulfilling ad hoc requests. ESSENTIAL FUNCTIONS: Reviews and organizes actuarial and operational data for use in a variety of …",
+      "url": "https://www.adzuna.com/land/ad/5986275854?se=nmJxMWb48RGZ-NEqdcbBeg&utm_medium=api&utm_source=75b5032a&v=4F6240C72C6A08497D6F36631105882190357810"
     },
     {
       "source": "Adzuna",
@@ -312,7 +165,7 @@
       "location": "Highlandtown, Baltimore",
       "market": "Actuarial",
       "posted": "2026-12-01",
-      "postedAgeDays": 12,
+      "postedAgeDays": 14,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
