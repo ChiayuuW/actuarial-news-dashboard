@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-21T20:30:59+00:00",
+  "generatedAt": "2026-12-22T18:26:43+00:00",
   "news": [
-    {
-      "title": "Regulatory Task Force Adopts Asset Adequacy Testing For Asset-intensive Life Reinsurance - Legal 500",
-      "source": "Google News: life insurance reinsurance asset adequacy ",
-      "category": "Life",
-      "priority": "High",
-      "published": "2026-12-17 12:08",
-      "summary": "Regulatory Task Force Adopts Asset Adequacy Testing For Asset-intensive Life Reinsurance Legal 500",
-      "whyItMatters": "Relevant to life valuation, asset adequacy testing, capital, reserve risk, and reinsurance governance.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSVh1REhoMFNaeUlQbmd4cUVwY1lCbFY0SkRBU09hVHNULWVSMzFuS190ckJGY2M3bHNFd2VFNElVck9wU2w1ZjNveUNoZjUybGZHQUlUYjlncnBNendSS0F4dzlvMk9EU3F3a3hobHJBalRna2lxaXZtUDdPNXdDampSQ2l2dUN3aHJBekJ2S1U0c3ZxOC1saXNKcWpQQWtuNTJiYU1VN3VmWGsxY2Jfd3p0RkUtM1o3dnNSZDJYMmhUdE9sUk8xN0dzQkdQaXg4VHpXUEVjVzRGSjl0Nk5YcWJoS24?oc=5"
-    },
     {
       "title": "US NAIC Spring 2025 National Meeting Highlights: Life Actuarial (A) Task Force – Asset Adequacy Testing For Reinsurance - Legal 500",
       "source": "Google News: life insurance reinsurance asset adequacy ",
@@ -20,16 +10,6 @@
       "summary": "US NAIC Spring 2025 National Meeting Highlights: Life Actuarial (A) Task Force – Asset Adequacy Testing For Reinsurance Legal 500",
       "whyItMatters": "Relevant to life valuation, asset adequacy testing, capital, reserve risk, and reinsurance governance.",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcExOdTBHQ2d4VWtkT29Jdmx5RnJOdF8waDdsYjIyUlQxVS1FMzNvOWJPTHk5cFZidk5EQ09WRGVqRVZOcTlxOFM0S1F0X3NsU2NVTThIODRLRld2REJjZURnLWhpMWVhMnRrMEdtSEowMDd4UjFVcjgtX1dGX25rREdiTFNjc3NCWTVpOEhBT2tqNzZKUS1CQk9NZl9HTGxTcmFQQjZmbEVwQ0NyN05qbDJ4RXhQSko2Z2VlQ3ZrMjFfSWJSVWdtVDJ2MnhhYm9aakZYbThhSUNIY3pDYTBXZzd1bDAxTHpSdTZUSjVrSXl0NlFmUl9COFhtNUpTUXU2dS16N2FiMm43amV6VXVJdkV2MFg?oc=5"
-    },
-    {
-      "title": "Academy Recognizes Former Senior Health Fellow Cori Uccello With Inaugural Professional Impact Award Established in Her Name - Yahoo Finance",
-      "source": "Google News: American Academy of Actuaries health insur",
-      "category": "Health",
-      "priority": "High",
-      "published": "2026-12-15 15:06",
-      "summary": "Academy Recognizes Former Senior Health Fellow Cori Uccello With Inaugural Professional Impact Award Established in Her Name Yahoo Finance",
-      "whyItMatters": "Relevant to health pricing, claims trend, rate filing, reserving, and utilization monitoring.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWFdLVjZjaGpuUHhTT05DZUFORFJjQU5CcDlhMnJEeEQ1MF92RklUaWQ5TmZEZHlmMzRZbjYtN3ZpMzlPZE1FanVxTEIzQVU3WW5rdTFLcVJ2dTAwMWpQWDBfYk0yZldOVW9ncjdvaWZuMVJfV2FCUko0SkpYV1lYTGszcXJ2anR6MUc0V09aMW9BSkxfQXdzX1VpOHBQSDI3Nmc?oc=5"
     },
     {
       "title": "Fifth Circuit Upholds ACA Risk Adjustment Program - Legal 500",
@@ -55,12 +35,72 @@
   "jobs": [
     {
       "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "NYCIRB",
+      "location": "Franklin D Roosevelt, Manhattan",
+      "market": "Actuarial",
+      "posted": "2026-12-21",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Job Description Job Description COMPANY DESCRIPTION \\n The New York Compensation Insurance Rating Board (NYCIRB) is a non-profit, unincorporated association of insurance carriers. NYCIRB is licensed by the New York State Department of Financial Services as the official workers’ compensation rate service organization in the State. In this capacity, NYCIRB provides a variety of services to the workers’ compensation industry, including data collection and analysis, and the development of loss cost…",
+      "url": "https://www.adzuna.com/land/ad/6016533356?se=yioGPTX-8RGwR-gctU1baw&utm_medium=api&utm_source=75b5032a&v=F7666D29D01F8047BCED9ACBFAA792E71B455B1A"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "NYCIRB",
+      "location": "Franklin D Roosevelt, Manhattan",
+      "market": "Actuarial",
+      "posted": "2026-12-21",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Job Description Job Description COMPANY DESCRIPTION \\n The New York Compensation Insurance Rating Board (NYCIRB) is a non-profit, unincorporated association of insurance carriers. NYCIRB is licensed by the New York State Department of Financial Services as the official workers’ compensation rate service organization in the State. In this capacity, NYCIRB provides a variety of services to the workers’ compensation industry, including data collection and analysis, and the development of loss cost…",
+      "url": "https://www.adzuna.com/land/ad/6016533356?se=bIF1QzX-8RGyMagwGNGV9w&utm_medium=api&utm_source=75b5032a&v=F7666D29D01F8047BCED9ACBFAA792E71B455B1A"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "NYCIRB",
+      "location": "New York City, New York",
+      "market": "Actuarial",
+      "posted": "2026-12-21",
+      "postedAgeDays": 1,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "COMPANY DESCRIPTION The New York Compensation Insurance Rating Board (NYCIRB) is a non-profit, unincorporated association of insurance carriers. NYCIRB is licensed by the New York State Department of Financial Services as the official workers’ compensation rate service organization in the State. In this capacity, NYCIRB provides a variety of services to the workers’ compensation industry, including data collection and analysis, and the development of loss costs and rating values. These activiti…",
+      "url": "https://www.adzuna.com/details/6016286439?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "NYCIRB",
+      "location": "Chelsea and Clinton, Manhattan",
+      "market": "Actuarial",
+      "posted": "2026-12-21",
+      "postedAgeDays": 1,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "COMPANY DESCRIPTION The New York Compensation Insurance Rating Board (NYCIRB) is a non-profit, unincorporated association of insurance carriers. NYCIRB is licensed by the New York State Department of Financial Services as the official workers’ compensation rate service organization in the State. In this capacity, NYCIRB provides a variety of services to the workers’ compensation industry, including data collection and analysis, and the development of loss costs and rating values. These activiti…",
+      "url": "https://www.adzuna.com/details/6016165522?utm_medium=api&utm_source=75b5032a"
+    },
+    {
+      "source": "Adzuna",
       "role": "Actuarial Reserving Analyst",
       "company": "Axis",
       "location": "Chicago, Cook County",
       "market": "Health",
       "posted": "2026-12-20",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -78,7 +118,7 @@
       "location": "Birmingham, Jefferson County",
       "market": "Health",
       "posted": "2026-12-20",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -95,7 +135,7 @@
       "location": "Detroit, Wayne County",
       "market": "Actuarial",
       "posted": "2026-12-19",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -110,13 +150,13 @@
       "location": "Phoenix, Maricopa County",
       "market": "Health",
       "posted": "2026-12-19",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Requisition number: 2403776 Job category: OptumInsight Consulting _This position is National Remote. You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week._ Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment betwe…",
-      "url": "https://www.adzuna.com/land/ad/6011254686?se=IFmfbn398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=B89DDC12EACE315E892D64BBAD58E7804FDD4993"
+      "url": "https://www.adzuna.com/land/ad/6011254686?se=yioGPTX-8RGwR-gctU1baw&utm_medium=api&utm_source=75b5032a&v=B89DDC12EACE315E892D64BBAD58E7804FDD4993"
     },
     {
       "source": "Adzuna",
@@ -125,13 +165,13 @@
       "location": "Minneapolis, Hennepin County",
       "market": "Health",
       "posted": "2026-12-19",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Requisition number: 2403776 Job category: OptumInsight Consulting _This position is National Remote. You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week._ Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment betwe…",
-      "url": "https://www.adzuna.com/land/ad/6011250953?se=IFmfbn398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=97E5B02F85E38429BA834081EB096C62D8E3E86F"
+      "url": "https://www.adzuna.com/land/ad/6011250953?se=yioGPTX-8RGwR-gctU1baw&utm_medium=api&utm_source=75b5032a&v=97E5B02F85E38429BA834081EB096C62D8E3E86F"
     },
     {
       "source": "Adzuna",
@@ -140,13 +180,13 @@
       "location": "Talcott Village, Hartford County",
       "market": "Health",
       "posted": "2026-12-19",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "Requisition number: 2403776 Job category: OptumInsight Consulting _This position is National Remote. You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week._ Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment betwe…",
-      "url": "https://www.adzuna.com/land/ad/6011236491?se=IFmfbn398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=83D2BAF439C390B18BD3C811BD3F51593C8FDD4E"
+      "url": "https://www.adzuna.com/land/ad/6011236491?se=yioGPTX-8RGwR-gctU1baw&utm_medium=api&utm_source=75b5032a&v=83D2BAF439C390B18BD3C811BD3F51593C8FDD4E"
     },
     {
       "source": "Adzuna",
@@ -155,7 +195,7 @@
       "location": "Tampa, Hillsborough County",
       "market": "Health",
       "posted": "2026-12-19",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -170,7 +210,7 @@
       "location": "New York City, New York",
       "market": "Health",
       "posted": "2026-12-19",
-      "postedAgeDays": 2,
+      "postedAgeDays": 3,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -178,51 +218,6 @@
       ],
       "summary": "Company Argo Group Argo Group is an underwriter of specialty insurance products in the property and casualty market. Argo offers a full line of products and services designed to meet the unique coverage and claims-handling needs of businesses. The Argo entities are wholly-owned subsidiaries of Clearbrook Group Holdings Inc. Job Description This position is a 100% in office role. Candidates must be able to work on-site at a designated company office during standard business hours . Must be a US …",
       "url": "https://www.adzuna.com/details/6011083509?utm_medium=api&utm_source=75b5032a"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst",
-      "company": "State of Washington",
-      "location": "Olympia, Thurston County",
-      "market": "Life",
-      "posted": "2026-12-17",
-      "postedAgeDays": 3,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Job Description \\n \\n \\n This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. \\n \\n Make a Difference: Protect Consumers & Join Our Dynamic Team! \\n The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rat…",
-      "url": "https://www.adzuna.com/land/ad/6009077701?se=IFmfbn398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=EA80CD6A3B6821D7BB4FB93B888EAFDC6719498C"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst",
-      "company": "State of Washington",
-      "location": "Olympia, Thurston County",
-      "market": "Life",
-      "posted": "2026-12-17",
-      "postedAgeDays": 3,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Job Description \\n \\n \\n This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. \\n \\n Make a Difference: Protect Consumers & Join Our Dynamic Team! \\n The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rat…",
-      "url": "https://www.adzuna.com/land/ad/6009077701?se=5raZc3398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=EA80CD6A3B6821D7BB4FB93B888EAFDC6719498C"
-    },
-    {
-      "source": "Adzuna",
-      "role": "Actuarial Analyst III",
-      "company": "Elevance Health",
-      "location": "Indianapolis, Marion County",
-      "market": "Life",
-      "posted": "2026-12-17",
-      "postedAgeDays": 3,
-      "experienceFit": "Likely early-career based on title/keywords",
-      "skills": [
-        "R"
-      ],
-      "summary": "Actuarial Analyst III Anticipated job Posting End Date: 01/04/2027 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Ple…",
-      "url": "https://www.adzuna.com/details/6009136014?utm_medium=api&utm_source=75b5032a"
     },
     {
       "source": "Adzuna",
@@ -244,15 +239,45 @@
       "role": "Actuarial Analyst",
       "company": "State of Washington",
       "location": "Olympia, Thurston County",
-      "market": "Health",
+      "market": "Life",
       "posted": "2026-12-17",
       "postedAgeDays": 4,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
-      "summary": "This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. Make a Difference: Protect Consumers & Join Our Dynamic Team! The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rates, Forms, and Provider Networks (…",
-      "url": "https://www.adzuna.com/land/ad/6008728891?se=IFmfbn398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=F21673F3F533F3BEF3CE321CE971B24B6D59EDBD"
+      "summary": "Job Description \\n \\n \\n This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. \\n \\n Make a Difference: Protect Consumers & Join Our Dynamic Team! \\n The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rat…",
+      "url": "https://www.adzuna.com/land/ad/6009077701?se=yioGPTX-8RGwR-gctU1baw&utm_medium=api&utm_source=75b5032a&v=EA80CD6A3B6821D7BB4FB93B888EAFDC6719498C"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "State of Washington",
+      "location": "Olympia, Thurston County",
+      "market": "Life",
+      "posted": "2026-12-17",
+      "postedAgeDays": 4,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Job Description \\n \\n \\n This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. \\n \\n Make a Difference: Protect Consumers & Join Our Dynamic Team! \\n The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rat…",
+      "url": "https://www.adzuna.com/land/ad/6009077701?se=bIF1QzX-8RGyMagwGNGV9w&utm_medium=api&utm_source=75b5032a&v=EA80CD6A3B6821D7BB4FB93B888EAFDC6719498C"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst III",
+      "company": "Elevance Health",
+      "location": "Indianapolis, Marion County",
+      "market": "Life",
+      "posted": "2026-12-17",
+      "postedAgeDays": 4,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "Actuarial Analyst III Anticipated job Posting End Date: 01/04/2027 Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Ple…",
+      "url": "https://www.adzuna.com/details/6009136014?utm_medium=api&utm_source=75b5032a"
     },
     {
       "source": "Adzuna",
@@ -261,13 +286,28 @@
       "location": "Olympia, Thurston County",
       "market": "Health",
       "posted": "2026-12-17",
-      "postedAgeDays": 4,
+      "postedAgeDays": 5,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
       ],
       "summary": "This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. Make a Difference: Protect Consumers & Join Our Dynamic Team! The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rates, Forms, and Provider Networks (…",
-      "url": "https://www.adzuna.com/land/ad/6008728891?se=5raZc3398RGHvtq5VRO8GA&utm_medium=api&utm_source=75b5032a&v=F21673F3F533F3BEF3CE321CE971B24B6D59EDBD"
+      "url": "https://www.adzuna.com/land/ad/6008728891?se=yioGPTX-8RGwR-gctU1baw&utm_medium=api&utm_source=75b5032a&v=F21673F3F533F3BEF3CE321CE971B24B6D59EDBD"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst",
+      "company": "State of Washington",
+      "location": "Olympia, Thurston County",
+      "market": "Health",
+      "posted": "2026-12-17",
+      "postedAgeDays": 5,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R"
+      ],
+      "summary": "This recruitment will remain open until J anuary 16, 2027 . The agency reserves the right to make a hiring decision at any time after the initial screening date on December 23, 2026 . It is in the applicant’s best interest to submit materials as soon as possible. Make a Difference: Protect Consumers & Join Our Dynamic Team! The Office of the Insurance Commissioner (OIC) seeks a qualified individual for the Actuarial Analyst position. This role is within the Rates, Forms, and Provider Networks (…",
+      "url": "https://www.adzuna.com/land/ad/6008728891?se=bIF1QzX-8RGyMagwGNGV9w&utm_medium=api&utm_source=75b5032a&v=F21673F3F533F3BEF3CE321CE971B24B6D59EDBD"
     },
     {
       "source": "Adzuna",
@@ -276,7 +316,7 @@
       "location": "Philadelphia, Philadelphia County",
       "market": "Health",
       "posted": "2026-12-17",
-      "postedAgeDays": 4,
+      "postedAgeDays": 5,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -292,7 +332,7 @@
       "location": "Philadelphia, Philadelphia County",
       "market": "Health",
       "posted": "2026-12-17",
-      "postedAgeDays": 4,
+      "postedAgeDays": 5,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -308,7 +348,7 @@
       "location": "Oakland, Alameda County",
       "market": "Life",
       "posted": "2026-12-17",
-      "postedAgeDays": 4,
+      "postedAgeDays": 5,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -324,7 +364,7 @@
       "location": "US",
       "market": "Pricing/Reserving",
       "posted": "2026-12-17",
-      "postedAgeDays": 4,
+      "postedAgeDays": 5,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -341,7 +381,7 @@
       "location": "Greenwich, Fairfield County",
       "market": "Pricing/Reserving",
       "posted": "2026-12-16",
-      "postedAgeDays": 5,
+      "postedAgeDays": 6,
       "experienceFit": "Likely <=3 years based on description",
       "skills": [
         "R",
@@ -358,7 +398,7 @@
       "location": "US",
       "market": "Life",
       "posted": "2026-12-13",
-      "postedAgeDays": 8,
+      "postedAgeDays": 9,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -378,7 +418,7 @@
       "location": "US",
       "market": "Pricing/Reserving",
       "posted": "2026-12-12",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -395,7 +435,7 @@
       "location": "Oriskany, Oneida County",
       "market": "Pricing/Reserving",
       "posted": "2026-12-10",
-      "postedAgeDays": 11,
+      "postedAgeDays": 12,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -411,7 +451,7 @@
       "location": "Tenderloin, San Francisco",
       "market": "Actuarial",
       "posted": "2026-12-08",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "Excel",
@@ -427,7 +467,7 @@
       "location": "Charlotte, Mecklenburg County",
       "market": "Health",
       "posted": "2026-12-09",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -444,7 +484,7 @@
       "location": "Hartford, Hartford County",
       "market": "Pricing/Reserving",
       "posted": "2026-12-09",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -460,14 +500,14 @@
       "location": "Talcott Village, Hartford County",
       "market": "Pricing/Reserving",
       "posted": "2026-12-09",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
         "Pricing"
       ],
       "summary": "Actuarial Analyst - AS08CE We're determined to make a difference and are proud to be an insurance company that goes well beyond coverages and policies. Working here means having every opportunity to achieve your goals - and to help others accomplish theirs, too. Join our team as we help shape the future. This position plays a key role for the General Liability LOB Actuarial team and will be supporting the pricing model and rate indications for the GL line of business. The candidate will have th…",
-      "url": "https://www.adzuna.com/land/ad/5996025287?se=ln3Cb3398RGnXsKDd3zf8A&utm_medium=api&utm_source=75b5032a&v=235EC29086B0C5A52D49D000A7FFB093A97EC84C"
+      "url": "https://www.adzuna.com/land/ad/5996025287?se=QqZXPjX-8RGBxNFIXebBTA&utm_medium=api&utm_source=75b5032a&v=235EC29086B0C5A52D49D000A7FFB093A97EC84C"
     }
   ],
   "jobSearchLinks": [
