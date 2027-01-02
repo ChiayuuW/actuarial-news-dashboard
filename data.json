@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2027-01-01T19:10:49+00:00",
+  "generatedAt": "2027-01-02T17:38:15+00:00",
   "news": [
-    {
-      "title": "Abacus Global Management - yespress.io",
-      "source": "Google News: mortality longevity life insurance actuari",
-      "category": "Life",
-      "priority": "Medium",
-      "published": "2026-12-26 08:00",
-      "summary": "Abacus Global Management yespress.io",
-      "whyItMatters": "Relevant to mortality/longevity assumptions, experience studies, pricing, and reserves.",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zTzFldG5uU2R0T0RGWnpHeW9DdlVlLUMtajNodkNwNTVWRVFtTVZKTVpKZFdzN0Z0UHMwN3FfbFVYWlBzVG9IQU10WDFOYThCbmYxekdoSQ?oc=5"
-    },
     {
       "title": "Young Professional Advisory Council: The Entrepreneurial Leap",
       "source": "SOA Podcasts RSS",
@@ -25,12 +15,44 @@
   "jobs": [
     {
       "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Kaiser Permanente",
+      "location": "Alameda Pt, Alameda County",
+      "market": "Life",
+      "posted": "2027-01-02",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Valuation"
+      ],
+      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
+      "url": "https://www.adzuna.com/land/ad/6029505661?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=69AA69CCFAD87D59D56A660499531071867A673E"
+    },
+    {
+      "source": "Adzuna",
+      "role": "Actuarial Analyst I",
+      "company": "Kaiser Permanente",
+      "location": "Alameda Pt, Alameda County",
+      "market": "Life",
+      "posted": "2027-01-02",
+      "postedAgeDays": 0,
+      "experienceFit": "Likely early-career based on title/keywords",
+      "skills": [
+        "R",
+        "Valuation"
+      ],
+      "summary": "Job Summary: This individual contributor is primarily responsible for assisting in researching and determining the likelihood of financial risk to the organization, supporting actuarial documentation, product line evaluation, and actuarial modeling, and assisting in financial risk and opportunity analyses. Essential Responsibilities: Pursues self-development and effective relationships with others by sharing information with coworkers and customers; listening and responding to performance feed…",
+      "url": "https://www.adzuna.com/land/ad/6029505661?se=ULznUdMG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=69AA69CCFAD87D59D56A660499531071867A673E"
+    },
+    {
+      "source": "Adzuna",
       "role": "Actuarial Analyst III",
       "company": "Elevance Health",
       "location": "Indianapolis, Marion County",
       "market": "Life",
       "posted": "2026-12-31",
-      "postedAgeDays": 0,
+      "postedAgeDays": 1,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -45,7 +67,7 @@
       "location": "Austin, Travis County",
       "market": "Health",
       "posted": "2026-12-31",
-      "postedAgeDays": 1,
+      "postedAgeDays": 2,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -61,7 +83,7 @@
       "location": "Tallahassee, Leon County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -78,7 +100,7 @@
       "location": "Grandview Heights, Franklin County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -86,7 +108,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021895537?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=50AEE753555871CC00893AD606DDA003F2FFDAE5"
+      "url": "https://www.adzuna.com/land/ad/6021895537?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=50AEE753555871CC00893AD606DDA003F2FFDAE5"
     },
     {
       "source": "Adzuna",
@@ -95,7 +117,7 @@
       "location": "Ny State Campus, Albany County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -103,7 +125,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021894169?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=9B2B7A57000CD277A5D4A734F3737DC5350F7CC1"
+      "url": "https://www.adzuna.com/land/ad/6021894169?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=9B2B7A57000CD277A5D4A734F3737DC5350F7CC1"
     },
     {
       "source": "Adzuna",
@@ -112,7 +134,7 @@
       "location": "Five Points, Wake County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -120,7 +142,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021892943?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=CAAE4C75795BE7738BA37FF5AD74A568D02BA598"
+      "url": "https://www.adzuna.com/land/ad/6021892943?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=CAAE4C75795BE7738BA37FF5AD74A568D02BA598"
     },
     {
       "source": "Adzuna",
@@ -129,7 +151,7 @@
       "location": "Springfield, Sangamon County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -146,7 +168,7 @@
       "location": "Atlanta, Fulton County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -154,7 +176,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021890893?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=A927734EB28F32C5F05AB477ED7E9948FEDF1A2E"
+      "url": "https://www.adzuna.com/land/ad/6021890893?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=A927734EB28F32C5F05AB477ED7E9948FEDF1A2E"
     },
     {
       "source": "Adzuna",
@@ -163,7 +185,7 @@
       "location": "Nashville, Davidson County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -171,7 +193,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021890745?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=235E3A2A4BC9C411B521052D990C2F4E6FD20EBA"
+      "url": "https://www.adzuna.com/land/ad/6021890745?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=235E3A2A4BC9C411B521052D990C2F4E6FD20EBA"
     },
     {
       "source": "Adzuna",
@@ -180,7 +202,7 @@
       "location": "Tumwater, Thurston County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -188,7 +210,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021887740?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=AD17AB14DF3B19FB3841EA033CD57267818AADB6"
+      "url": "https://www.adzuna.com/land/ad/6021887740?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=AD17AB14DF3B19FB3841EA033CD57267818AADB6"
     },
     {
       "source": "Adzuna",
@@ -197,7 +219,7 @@
       "location": "Trenton, Mercer County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -205,7 +227,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021886285?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=1AE33A7069795E503A06A583CEE7B1906298C522"
+      "url": "https://www.adzuna.com/land/ad/6021886285?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=1AE33A7069795E503A06A583CEE7B1906298C522"
     },
     {
       "source": "Adzuna",
@@ -214,7 +236,7 @@
       "location": "Lansing, Ingham County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -222,7 +244,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021884618?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=9D13636A20C511534FC1E8E92476F4F582769CEE"
+      "url": "https://www.adzuna.com/land/ad/6021884618?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=9D13636A20C511534FC1E8E92476F4F582769CEE"
     },
     {
       "source": "Adzuna",
@@ -231,7 +253,7 @@
       "location": "Boston, Suffolk County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -239,7 +261,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021877162?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=7B4C2D6152B476763242DF3AFF5F65827248F01F"
+      "url": "https://www.adzuna.com/land/ad/6021877162?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=7B4C2D6152B476763242DF3AFF5F65827248F01F"
     },
     {
       "source": "Adzuna",
@@ -248,7 +270,7 @@
       "location": "Uptown, Marion County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -256,7 +278,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021876419?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=7A968581F35CE0BA069B5B2C11B8828BC2F42AB7"
+      "url": "https://www.adzuna.com/land/ad/6021876419?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=7A968581F35CE0BA069B5B2C11B8828BC2F42AB7"
     },
     {
       "source": "Adzuna",
@@ -265,7 +287,7 @@
       "location": "Edgewood, Richland County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -273,7 +295,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021876164?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=60980C75FB3876EABC41B4F759E09A34F2B85C87"
+      "url": "https://www.adzuna.com/land/ad/6021876164?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=60980C75FB3876EABC41B4F759E09A34F2B85C87"
     },
     {
       "source": "Adzuna",
@@ -282,7 +304,7 @@
       "location": "Madison, Dane County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -290,7 +312,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021876038?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=3E4DC2375B59DE7B7329AD66E9B8AEA1356A7C52"
+      "url": "https://www.adzuna.com/land/ad/6021876038?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=3E4DC2375B59DE7B7329AD66E9B8AEA1356A7C52"
     },
     {
       "source": "Adzuna",
@@ -299,7 +321,7 @@
       "location": "Cedar, Cole County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -307,7 +329,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021875956?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=D7D3A7F821839D90C5E68FE44CE848E2357F2455"
+      "url": "https://www.adzuna.com/land/ad/6021875956?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=D7D3A7F821839D90C5E68FE44CE848E2357F2455"
     },
     {
       "source": "Adzuna",
@@ -316,7 +338,7 @@
       "location": "Phoenix, Maricopa County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -324,7 +346,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021874482?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=4FB30F8D1E690F4F7AE2B32C1D72DA96692CC55C"
+      "url": "https://www.adzuna.com/land/ad/6021874482?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=4FB30F8D1E690F4F7AE2B32C1D72DA96692CC55C"
     },
     {
       "source": "Adzuna",
@@ -333,7 +355,7 @@
       "location": "Saint Paul, Ramsey County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -341,7 +363,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021874215?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=4B03083144F042C7761B93514A1E491AD24E3264"
+      "url": "https://www.adzuna.com/land/ad/6021874215?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=4B03083144F042C7761B93514A1E491AD24E3264"
     },
     {
       "source": "Adzuna",
@@ -350,7 +372,7 @@
       "location": "Penbrook, Dauphin County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -367,7 +389,7 @@
       "location": "Oklahoma City, Oklahoma County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -375,7 +397,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021873799?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=920F09DD2BF642BCF7FBC797BD879DDCCD53AF1B"
+      "url": "https://www.adzuna.com/land/ad/6021873799?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=920F09DD2BF642BCF7FBC797BD879DDCCD53AF1B"
     },
     {
       "source": "Adzuna",
@@ -384,7 +406,7 @@
       "location": "Chisolm, Montgomery County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -392,7 +414,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021872767?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=2930E1ECE45D020C09F1BA16E5C421FEEB48B56B"
+      "url": "https://www.adzuna.com/land/ad/6021872767?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=2930E1ECE45D020C09F1BA16E5C421FEEB48B56B"
     },
     {
       "source": "Adzuna",
@@ -401,7 +423,7 @@
       "location": "Salem, Marion County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -409,7 +431,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021870978?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=930E48A498964825A650158A08F0593FBA6D67CF"
+      "url": "https://www.adzuna.com/land/ad/6021870978?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=930E48A498964825A650158A08F0593FBA6D67CF"
     },
     {
       "source": "Adzuna",
@@ -418,7 +440,7 @@
       "location": "Baton Rouge, East Baton Rouge Parish",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -426,7 +448,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021870888?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=A0D124E0C085C68A6C9A9E849AB6BF7D17F76DBE"
+      "url": "https://www.adzuna.com/land/ad/6021870888?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=A0D124E0C085C68A6C9A9E849AB6BF7D17F76DBE"
     },
     {
       "source": "Adzuna",
@@ -435,7 +457,7 @@
       "location": "Frankfort, Franklin County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -443,7 +465,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021870299?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=004095B3E4D99FE13545889B6653D85E7D25173C"
+      "url": "https://www.adzuna.com/land/ad/6021870299?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=004095B3E4D99FE13545889B6653D85E7D25173C"
     },
     {
       "source": "Adzuna",
@@ -452,7 +474,7 @@
       "location": "Annapolis, Anne Arundel County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -460,7 +482,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021868761?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=16782189B6B1F1A0E50BC4C18CFD1110E5A98F3F"
+      "url": "https://www.adzuna.com/land/ad/6021868761?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=16782189B6B1F1A0E50BC4C18CFD1110E5A98F3F"
     },
     {
       "source": "Adzuna",
@@ -469,7 +491,7 @@
       "location": "Topeka, Shawnee County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -477,7 +499,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021868415?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=42FE261A48FAB55C1340F14071539E21FE27FDCF"
+      "url": "https://www.adzuna.com/land/ad/6021868415?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=42FE261A48FAB55C1340F14071539E21FE27FDCF"
     },
     {
       "source": "Adzuna",
@@ -486,7 +508,7 @@
       "location": "Talcott Village, Hartford County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -494,7 +516,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021866045?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=0897F2CE2CCDBE3EE89539DA531C9316DBC739A0"
+      "url": "https://www.adzuna.com/land/ad/6021866045?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=0897F2CE2CCDBE3EE89539DA531C9316DBC739A0"
     },
     {
       "source": "Adzuna",
@@ -503,7 +525,7 @@
       "location": "Des Moines, Polk County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -511,7 +533,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021864665?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=1F3286BA93D6685F1E5BCB23EB79F160F68D9124"
+      "url": "https://www.adzuna.com/land/ad/6021864665?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=1F3286BA93D6685F1E5BCB23EB79F160F68D9124"
     },
     {
       "source": "Adzuna",
@@ -520,7 +542,7 @@
       "location": "Charleston, Kanawha County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -528,7 +550,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021863116?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=FAAA0ED4C1A5B591B0F5868059A0D542ECC80D2B"
+      "url": "https://www.adzuna.com/land/ad/6021863116?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=FAAA0ED4C1A5B591B0F5868059A0D542ECC80D2B"
     },
     {
       "source": "Adzuna",
@@ -537,7 +559,7 @@
       "location": "Bonnie, Utah County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -545,7 +567,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862779?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=E029CA3E200FDD7F610525625D35AE841885882C"
+      "url": "https://www.adzuna.com/land/ad/6021862779?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=E029CA3E200FDD7F610525625D35AE841885882C"
     },
     {
       "source": "Adzuna",
@@ -554,7 +576,7 @@
       "location": "Carson Mall, Carson City",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -562,7 +584,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862303?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=AC6F37D8C1D465457C510584FF2A0FA762464A0F"
+      "url": "https://www.adzuna.com/land/ad/6021862303?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=AC6F37D8C1D465457C510584FF2A0FA762464A0F"
     },
     {
       "source": "Adzuna",
@@ -571,7 +593,7 @@
       "location": "Jackson, Hinds County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -579,7 +601,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862296?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=A2F8407D65E74CC63A45F508A4815B8DAB6348A1"
+      "url": "https://www.adzuna.com/land/ad/6021862296?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=A2F8407D65E74CC63A45F508A4815B8DAB6348A1"
     },
     {
       "source": "Adzuna",
@@ -588,7 +610,7 @@
       "location": "Cammack Village, Pulaski County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -596,7 +618,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862257?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=28D612FA7EF6C67A725905B7DCCDD3C284649BB3"
+      "url": "https://www.adzuna.com/land/ad/6021862257?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=28D612FA7EF6C67A725905B7DCCDD3C284649BB3"
     },
     {
       "source": "Adzuna",
@@ -605,7 +627,7 @@
       "location": "La Cienga, Santa Fe County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -613,7 +635,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021861866?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=1AC5826A66C2392B85B03F5507C18783D06EA888"
+      "url": "https://www.adzuna.com/land/ad/6021861866?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=1AC5826A66C2392B85B03F5507C18783D06EA888"
     },
     {
       "source": "Adzuna",
@@ -622,7 +644,7 @@
       "location": "State House, Lancaster County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -630,7 +652,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021861840?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=A41574DE4DED7D9BD5B94FA1CA351D3EEA785025"
+      "url": "https://www.adzuna.com/land/ad/6021861840?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=A41574DE4DED7D9BD5B94FA1CA351D3EEA785025"
     },
     {
       "source": "Adzuna",
@@ -639,7 +661,7 @@
       "location": "Washington, D.C., US",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -647,7 +669,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021859776?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=6C032F0934FCB2B3415E27DE63656E02CB092A17"
+      "url": "https://www.adzuna.com/land/ad/6021859776?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=6C032F0934FCB2B3415E27DE63656E02CB092A17"
     },
     {
       "source": "Adzuna",
@@ -656,7 +678,7 @@
       "location": "Boise, Ada County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -664,7 +686,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021857299?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=1F5BCC585B62BC33A1BB87B5A547CEE6B915C1A5"
+      "url": "https://www.adzuna.com/land/ad/6021857299?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=1F5BCC585B62BC33A1BB87B5A547CEE6B915C1A5"
     },
     {
       "source": "Adzuna",
@@ -673,7 +695,7 @@
       "location": "Glendale, Denver",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -681,7 +703,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021853150?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=8E7E9AFF99D8F1404027472D5E7352D256FA4004"
+      "url": "https://www.adzuna.com/land/ad/6021853150?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=8E7E9AFF99D8F1404027472D5E7352D256FA4004"
     },
     {
       "source": "Adzuna",
@@ -690,7 +712,7 @@
       "location": "Sacramento, Sacramento County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -698,7 +720,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021839490?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=9F43EE6A6BE8DDEFDADFB25C40323A509E26DF14"
+      "url": "https://www.adzuna.com/land/ad/6021839490?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=9F43EE6A6BE8DDEFDADFB25C40323A509E26DF14"
     },
     {
       "source": "Adzuna",
@@ -707,7 +729,7 @@
       "location": "Capitol, Richmond",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -724,7 +746,7 @@
       "location": "Montpelier, Washington County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -732,7 +754,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021608258?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=383658B27A37F6768D97AB2B32B67FDF6C0D6E50"
+      "url": "https://www.adzuna.com/land/ad/6021608258?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=383658B27A37F6768D97AB2B32B67FDF6C0D6E50"
     },
     {
       "source": "Adzuna",
@@ -741,7 +763,7 @@
       "location": "Pierre, Hughes County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -749,7 +771,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021479264?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=8F08508C32E0C7C0755B2A44B3002EBB97B00E48"
+      "url": "https://www.adzuna.com/land/ad/6021479264?se=ttDEStMG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=8F08508C32E0C7C0755B2A44B3002EBB97B00E48"
     },
     {
       "source": "Adzuna",
@@ -758,7 +780,7 @@
       "location": "Archer, Laramie County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -766,7 +788,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021479230?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=D3486AA2B48ADE38D0C082D1123B2A06D5DF497A"
+      "url": "https://www.adzuna.com/land/ad/6021479230?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=D3486AA2B48ADE38D0C082D1123B2A06D5DF497A"
     },
     {
       "source": "Adzuna",
@@ -775,7 +797,7 @@
       "location": "Providence, Providence County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -783,7 +805,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478579?se=AkKIDhcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=6B844456F263EF2E28836189F82A092E5CC06BC9"
+      "url": "https://www.adzuna.com/land/ad/6021478579?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=6B844456F263EF2E28836189F82A092E5CC06BC9"
     },
     {
       "source": "Adzuna",
@@ -792,7 +814,7 @@
       "location": "Bismarck, Burleigh County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -800,7 +822,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478569?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=5A06782F3CE3E6E16B128DB00D4B049CF4B91CEB"
+      "url": "https://www.adzuna.com/land/ad/6021478569?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=5A06782F3CE3E6E16B128DB00D4B049CF4B91CEB"
     },
     {
       "source": "Adzuna",
@@ -809,7 +831,7 @@
       "location": "Wyoming, Kent County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -817,7 +839,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478504?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=ECFFD7861C95151C7A618F2E71F0CE1A68383D34"
+      "url": "https://www.adzuna.com/land/ad/6021478504?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=ECFFD7861C95151C7A618F2E71F0CE1A68383D34"
     },
     {
       "source": "Adzuna",
@@ -826,7 +848,7 @@
       "location": "Douglas, Juneau",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -843,7 +865,7 @@
       "location": "Urbanización El Vedado, San Juan",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -851,7 +873,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478217?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=44891C6F2CAFF5D8F07CF88FADF9FE57B9F4DD70"
+      "url": "https://www.adzuna.com/land/ad/6021478217?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=44891C6F2CAFF5D8F07CF88FADF9FE57B9F4DD70"
     },
     {
       "source": "Adzuna",
@@ -860,7 +882,7 @@
       "location": "Augusta, Kennebec County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -868,7 +890,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021449875?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=889C6FBCC498DAED6C50A31E3F65AA07731B10E1"
+      "url": "https://www.adzuna.com/land/ad/6021449875?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=889C6FBCC498DAED6C50A31E3F65AA07731B10E1"
     },
     {
       "source": "Adzuna",
@@ -877,7 +899,7 @@
       "location": "Helena, Lewis and Clark County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -885,7 +907,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021449471?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=FFFBA17E8C0D83B35E3112B78AA4EF57352C95DD"
+      "url": "https://www.adzuna.com/land/ad/6021449471?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=FFFBA17E8C0D83B35E3112B78AA4EF57352C95DD"
     },
     {
       "source": "Adzuna",
@@ -894,7 +916,7 @@
       "location": "Wake Island, Honolulu",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -902,7 +924,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021449253?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=F93B2A15C24C2E3A951C960DBA165BCF1B99355E"
+      "url": "https://www.adzuna.com/land/ad/6021449253?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=F93B2A15C24C2E3A951C960DBA165BCF1B99355E"
     },
     {
       "source": "Adzuna",
@@ -911,7 +933,7 @@
       "location": "Grandview Heights, Franklin County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -919,7 +941,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021895537?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=50AEE753555871CC00893AD606DDA003F2FFDAE5"
+      "url": "https://www.adzuna.com/land/ad/6021895537?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=50AEE753555871CC00893AD606DDA003F2FFDAE5"
     },
     {
       "source": "Adzuna",
@@ -928,7 +950,7 @@
       "location": "Ny State Campus, Albany County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -936,7 +958,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021894169?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=9B2B7A57000CD277A5D4A734F3737DC5350F7CC1"
+      "url": "https://www.adzuna.com/land/ad/6021894169?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=9B2B7A57000CD277A5D4A734F3737DC5350F7CC1"
     },
     {
       "source": "Adzuna",
@@ -945,7 +967,7 @@
       "location": "Five Points, Wake County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -953,7 +975,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021892943?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=CAAE4C75795BE7738BA37FF5AD74A568D02BA598"
+      "url": "https://www.adzuna.com/land/ad/6021892943?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=CAAE4C75795BE7738BA37FF5AD74A568D02BA598"
     },
     {
       "source": "Adzuna",
@@ -962,7 +984,7 @@
       "location": "Atlanta, Fulton County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -970,7 +992,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021890893?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=A927734EB28F32C5F05AB477ED7E9948FEDF1A2E"
+      "url": "https://www.adzuna.com/land/ad/6021890893?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=A927734EB28F32C5F05AB477ED7E9948FEDF1A2E"
     },
     {
       "source": "Adzuna",
@@ -979,7 +1001,7 @@
       "location": "Nashville, Davidson County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -987,7 +1009,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021890745?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=235E3A2A4BC9C411B521052D990C2F4E6FD20EBA"
+      "url": "https://www.adzuna.com/land/ad/6021890745?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=235E3A2A4BC9C411B521052D990C2F4E6FD20EBA"
     },
     {
       "source": "Adzuna",
@@ -996,7 +1018,7 @@
       "location": "Tumwater, Thurston County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1004,7 +1026,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021887740?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=AD17AB14DF3B19FB3841EA033CD57267818AADB6"
+      "url": "https://www.adzuna.com/land/ad/6021887740?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=AD17AB14DF3B19FB3841EA033CD57267818AADB6"
     },
     {
       "source": "Adzuna",
@@ -1013,7 +1035,7 @@
       "location": "Trenton, Mercer County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1021,7 +1043,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021886285?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=1AE33A7069795E503A06A583CEE7B1906298C522"
+      "url": "https://www.adzuna.com/land/ad/6021886285?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=1AE33A7069795E503A06A583CEE7B1906298C522"
     },
     {
       "source": "Adzuna",
@@ -1030,7 +1052,7 @@
       "location": "Lansing, Ingham County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1038,7 +1060,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021884618?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=9D13636A20C511534FC1E8E92476F4F582769CEE"
+      "url": "https://www.adzuna.com/land/ad/6021884618?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=9D13636A20C511534FC1E8E92476F4F582769CEE"
     },
     {
       "source": "Adzuna",
@@ -1047,7 +1069,7 @@
       "location": "Boston, Suffolk County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1055,7 +1077,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021877162?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=7B4C2D6152B476763242DF3AFF5F65827248F01F"
+      "url": "https://www.adzuna.com/land/ad/6021877162?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=7B4C2D6152B476763242DF3AFF5F65827248F01F"
     },
     {
       "source": "Adzuna",
@@ -1064,7 +1086,7 @@
       "location": "Uptown, Marion County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1072,7 +1094,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021876419?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=7A968581F35CE0BA069B5B2C11B8828BC2F42AB7"
+      "url": "https://www.adzuna.com/land/ad/6021876419?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=7A968581F35CE0BA069B5B2C11B8828BC2F42AB7"
     },
     {
       "source": "Adzuna",
@@ -1081,7 +1103,7 @@
       "location": "Edgewood, Richland County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1089,7 +1111,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021876164?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=60980C75FB3876EABC41B4F759E09A34F2B85C87"
+      "url": "https://www.adzuna.com/land/ad/6021876164?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=60980C75FB3876EABC41B4F759E09A34F2B85C87"
     },
     {
       "source": "Adzuna",
@@ -1098,7 +1120,7 @@
       "location": "Madison, Dane County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1106,7 +1128,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021876038?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=3E4DC2375B59DE7B7329AD66E9B8AEA1356A7C52"
+      "url": "https://www.adzuna.com/land/ad/6021876038?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=3E4DC2375B59DE7B7329AD66E9B8AEA1356A7C52"
     },
     {
       "source": "Adzuna",
@@ -1115,7 +1137,7 @@
       "location": "Cedar, Cole County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1123,7 +1145,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021875956?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=D7D3A7F821839D90C5E68FE44CE848E2357F2455"
+      "url": "https://www.adzuna.com/land/ad/6021875956?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=D7D3A7F821839D90C5E68FE44CE848E2357F2455"
     },
     {
       "source": "Adzuna",
@@ -1132,7 +1154,7 @@
       "location": "Phoenix, Maricopa County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1140,7 +1162,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021874482?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=4FB30F8D1E690F4F7AE2B32C1D72DA96692CC55C"
+      "url": "https://www.adzuna.com/land/ad/6021874482?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=4FB30F8D1E690F4F7AE2B32C1D72DA96692CC55C"
     },
     {
       "source": "Adzuna",
@@ -1149,7 +1171,7 @@
       "location": "Saint Paul, Ramsey County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1157,7 +1179,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021874215?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=4B03083144F042C7761B93514A1E491AD24E3264"
+      "url": "https://www.adzuna.com/land/ad/6021874215?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=4B03083144F042C7761B93514A1E491AD24E3264"
     },
     {
       "source": "Adzuna",
@@ -1166,7 +1188,7 @@
       "location": "Oklahoma City, Oklahoma County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1174,7 +1196,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021873799?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=920F09DD2BF642BCF7FBC797BD879DDCCD53AF1B"
+      "url": "https://www.adzuna.com/land/ad/6021873799?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=920F09DD2BF642BCF7FBC797BD879DDCCD53AF1B"
     },
     {
       "source": "Adzuna",
@@ -1183,7 +1205,7 @@
       "location": "Chisolm, Montgomery County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1191,7 +1213,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021872767?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=2930E1ECE45D020C09F1BA16E5C421FEEB48B56B"
+      "url": "https://www.adzuna.com/land/ad/6021872767?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=2930E1ECE45D020C09F1BA16E5C421FEEB48B56B"
     },
     {
       "source": "Adzuna",
@@ -1200,7 +1222,7 @@
       "location": "Salem, Marion County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1208,7 +1230,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021870978?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=930E48A498964825A650158A08F0593FBA6D67CF"
+      "url": "https://www.adzuna.com/land/ad/6021870978?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=930E48A498964825A650158A08F0593FBA6D67CF"
     },
     {
       "source": "Adzuna",
@@ -1217,7 +1239,7 @@
       "location": "Baton Rouge, East Baton Rouge Parish",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1225,7 +1247,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021870888?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=A0D124E0C085C68A6C9A9E849AB6BF7D17F76DBE"
+      "url": "https://www.adzuna.com/land/ad/6021870888?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=A0D124E0C085C68A6C9A9E849AB6BF7D17F76DBE"
     },
     {
       "source": "Adzuna",
@@ -1234,7 +1256,7 @@
       "location": "Frankfort, Franklin County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1242,7 +1264,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021870299?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=004095B3E4D99FE13545889B6653D85E7D25173C"
+      "url": "https://www.adzuna.com/land/ad/6021870299?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=004095B3E4D99FE13545889B6653D85E7D25173C"
     },
     {
       "source": "Adzuna",
@@ -1251,7 +1273,7 @@
       "location": "Annapolis, Anne Arundel County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1259,7 +1281,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021868761?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=16782189B6B1F1A0E50BC4C18CFD1110E5A98F3F"
+      "url": "https://www.adzuna.com/land/ad/6021868761?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=16782189B6B1F1A0E50BC4C18CFD1110E5A98F3F"
     },
     {
       "source": "Adzuna",
@@ -1268,7 +1290,7 @@
       "location": "Topeka, Shawnee County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1276,7 +1298,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021868415?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=42FE261A48FAB55C1340F14071539E21FE27FDCF"
+      "url": "https://www.adzuna.com/land/ad/6021868415?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=42FE261A48FAB55C1340F14071539E21FE27FDCF"
     },
     {
       "source": "Adzuna",
@@ -1285,7 +1307,7 @@
       "location": "Talcott Village, Hartford County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1293,7 +1315,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021866045?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=0897F2CE2CCDBE3EE89539DA531C9316DBC739A0"
+      "url": "https://www.adzuna.com/land/ad/6021866045?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=0897F2CE2CCDBE3EE89539DA531C9316DBC739A0"
     },
     {
       "source": "Adzuna",
@@ -1302,7 +1324,7 @@
       "location": "Des Moines, Polk County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1310,7 +1332,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021864665?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=1F3286BA93D6685F1E5BCB23EB79F160F68D9124"
+      "url": "https://www.adzuna.com/land/ad/6021864665?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=1F3286BA93D6685F1E5BCB23EB79F160F68D9124"
     },
     {
       "source": "Adzuna",
@@ -1319,7 +1341,7 @@
       "location": "Charleston, Kanawha County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1327,7 +1349,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021863116?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=FAAA0ED4C1A5B591B0F5868059A0D542ECC80D2B"
+      "url": "https://www.adzuna.com/land/ad/6021863116?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=FAAA0ED4C1A5B591B0F5868059A0D542ECC80D2B"
     },
     {
       "source": "Adzuna",
@@ -1336,7 +1358,7 @@
       "location": "Bonnie, Utah County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1344,7 +1366,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862779?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=E029CA3E200FDD7F610525625D35AE841885882C"
+      "url": "https://www.adzuna.com/land/ad/6021862779?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=E029CA3E200FDD7F610525625D35AE841885882C"
     },
     {
       "source": "Adzuna",
@@ -1353,7 +1375,7 @@
       "location": "Carson Mall, Carson City",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1361,7 +1383,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862303?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=AC6F37D8C1D465457C510584FF2A0FA762464A0F"
+      "url": "https://www.adzuna.com/land/ad/6021862303?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=AC6F37D8C1D465457C510584FF2A0FA762464A0F"
     },
     {
       "source": "Adzuna",
@@ -1370,7 +1392,7 @@
       "location": "Jackson, Hinds County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1378,7 +1400,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862296?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=A2F8407D65E74CC63A45F508A4815B8DAB6348A1"
+      "url": "https://www.adzuna.com/land/ad/6021862296?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=A2F8407D65E74CC63A45F508A4815B8DAB6348A1"
     },
     {
       "source": "Adzuna",
@@ -1387,7 +1409,7 @@
       "location": "Cammack Village, Pulaski County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1395,7 +1417,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021862257?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=28D612FA7EF6C67A725905B7DCCDD3C284649BB3"
+      "url": "https://www.adzuna.com/land/ad/6021862257?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=28D612FA7EF6C67A725905B7DCCDD3C284649BB3"
     },
     {
       "source": "Adzuna",
@@ -1404,7 +1426,7 @@
       "location": "La Cienga, Santa Fe County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1412,7 +1434,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021861866?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=1AC5826A66C2392B85B03F5507C18783D06EA888"
+      "url": "https://www.adzuna.com/land/ad/6021861866?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=1AC5826A66C2392B85B03F5507C18783D06EA888"
     },
     {
       "source": "Adzuna",
@@ -1421,7 +1443,7 @@
       "location": "State House, Lancaster County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1429,7 +1451,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021861840?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=A41574DE4DED7D9BD5B94FA1CA351D3EEA785025"
+      "url": "https://www.adzuna.com/land/ad/6021861840?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=A41574DE4DED7D9BD5B94FA1CA351D3EEA785025"
     },
     {
       "source": "Adzuna",
@@ -1438,7 +1460,7 @@
       "location": "Washington, D.C., US",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1446,7 +1468,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021859776?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=6C032F0934FCB2B3415E27DE63656E02CB092A17"
+      "url": "https://www.adzuna.com/land/ad/6021859776?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=6C032F0934FCB2B3415E27DE63656E02CB092A17"
     },
     {
       "source": "Adzuna",
@@ -1455,7 +1477,7 @@
       "location": "Boise, Ada County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1463,7 +1485,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021857299?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=1F5BCC585B62BC33A1BB87B5A547CEE6B915C1A5"
+      "url": "https://www.adzuna.com/land/ad/6021857299?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=1F5BCC585B62BC33A1BB87B5A547CEE6B915C1A5"
     },
     {
       "source": "Adzuna",
@@ -1472,7 +1494,7 @@
       "location": "Glendale, Denver",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1480,7 +1502,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021853150?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=8E7E9AFF99D8F1404027472D5E7352D256FA4004"
+      "url": "https://www.adzuna.com/land/ad/6021853150?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=8E7E9AFF99D8F1404027472D5E7352D256FA4004"
     },
     {
       "source": "Adzuna",
@@ -1489,7 +1511,7 @@
       "location": "Sacramento, Sacramento County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1497,7 +1519,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021839490?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=9F43EE6A6BE8DDEFDADFB25C40323A509E26DF14"
+      "url": "https://www.adzuna.com/land/ad/6021839490?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=9F43EE6A6BE8DDEFDADFB25C40323A509E26DF14"
     },
     {
       "source": "Adzuna",
@@ -1506,7 +1528,7 @@
       "location": "Montpelier, Washington County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1514,7 +1536,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021608258?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=383658B27A37F6768D97AB2B32B67FDF6C0D6E50"
+      "url": "https://www.adzuna.com/land/ad/6021608258?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=383658B27A37F6768D97AB2B32B67FDF6C0D6E50"
     },
     {
       "source": "Adzuna",
@@ -1523,7 +1545,7 @@
       "location": "Pierre, Hughes County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1531,7 +1553,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021479264?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=8F08508C32E0C7C0755B2A44B3002EBB97B00E48"
+      "url": "https://www.adzuna.com/land/ad/6021479264?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=8F08508C32E0C7C0755B2A44B3002EBB97B00E48"
     },
     {
       "source": "Adzuna",
@@ -1540,7 +1562,7 @@
       "location": "Archer, Laramie County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1548,7 +1570,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021479230?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=D3486AA2B48ADE38D0C082D1123B2A06D5DF497A"
+      "url": "https://www.adzuna.com/land/ad/6021479230?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=D3486AA2B48ADE38D0C082D1123B2A06D5DF497A"
     },
     {
       "source": "Adzuna",
@@ -1557,7 +1579,7 @@
       "location": "Providence, Providence County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1565,7 +1587,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478579?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=6B844456F263EF2E28836189F82A092E5CC06BC9"
+      "url": "https://www.adzuna.com/land/ad/6021478579?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=6B844456F263EF2E28836189F82A092E5CC06BC9"
     },
     {
       "source": "Adzuna",
@@ -1574,7 +1596,7 @@
       "location": "Bismarck, Burleigh County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1582,7 +1604,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478569?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=5A06782F3CE3E6E16B128DB00D4B049CF4B91CEB"
+      "url": "https://www.adzuna.com/land/ad/6021478569?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=5A06782F3CE3E6E16B128DB00D4B049CF4B91CEB"
     },
     {
       "source": "Adzuna",
@@ -1591,7 +1613,7 @@
       "location": "Wyoming, Kent County",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1599,7 +1621,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478504?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=ECFFD7861C95151C7A618F2E71F0CE1A68383D34"
+      "url": "https://www.adzuna.com/land/ad/6021478504?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=ECFFD7861C95151C7A618F2E71F0CE1A68383D34"
     },
     {
       "source": "Adzuna",
@@ -1608,7 +1630,7 @@
       "location": "Urbanización El Vedado, San Juan",
       "market": "Health",
       "posted": "2026-12-26",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1616,7 +1638,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021478217?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=44891C6F2CAFF5D8F07CF88FADF9FE57B9F4DD70"
+      "url": "https://www.adzuna.com/land/ad/6021478217?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=44891C6F2CAFF5D8F07CF88FADF9FE57B9F4DD70"
     },
     {
       "source": "Adzuna",
@@ -1625,7 +1647,7 @@
       "location": "Augusta, Kennebec County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1633,7 +1655,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021449875?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=889C6FBCC498DAED6C50A31E3F65AA07731B10E1"
+      "url": "https://www.adzuna.com/land/ad/6021449875?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=889C6FBCC498DAED6C50A31E3F65AA07731B10E1"
     },
     {
       "source": "Adzuna",
@@ -1642,7 +1664,7 @@
       "location": "Helena, Lewis and Clark County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1650,7 +1672,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021449471?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=FFFBA17E8C0D83B35E3112B78AA4EF57352C95DD"
+      "url": "https://www.adzuna.com/land/ad/6021449471?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=FFFBA17E8C0D83B35E3112B78AA4EF57352C95DD"
     },
     {
       "source": "Adzuna",
@@ -1659,7 +1681,7 @@
       "location": "Wake Island, Honolulu",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 6,
+      "postedAgeDays": 7,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1667,7 +1689,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6021449253?se=SLl3ERcG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=F93B2A15C24C2E3A951C960DBA165BCF1B99355E"
+      "url": "https://www.adzuna.com/land/ad/6021449253?se=QANPT9MG8hGTd9Wf_bpZGA&utm_medium=api&utm_source=75b5032a&v=F93B2A15C24C2E3A951C960DBA165BCF1B99355E"
     },
     {
       "source": "Adzuna",
@@ -1676,7 +1698,7 @@
       "location": "Tarrytown, Travis County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1693,7 +1715,7 @@
       "location": "Concord, Merrimack County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1701,7 +1723,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6020965611?se=JIA7DxcG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=75b5032a&v=D64D76854DD21579FA67B3E70480FB94A540FED4"
+      "url": "https://www.adzuna.com/land/ad/6020965611?se=oi6JS9MG8hGNgcpXESgjaQ&utm_medium=api&utm_source=75b5032a&v=D64D76854DD21579FA67B3E70480FB94A540FED4"
     },
     {
       "source": "Adzuna",
@@ -1710,7 +1732,7 @@
       "location": "US",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1727,7 +1749,7 @@
       "location": "Concord, Merrimack County",
       "market": "Health",
       "posted": "2026-12-25",
-      "postedAgeDays": 7,
+      "postedAgeDays": 8,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1735,7 +1757,7 @@
         "Medicare"
       ],
       "summary": "Become a part of our caring community The Actuarial Analyst 1, Pricing is responsible for providing support in the development of Medicare Part D Inflation assumptions for Individual PDP, MAPD, and Group Medicare products to support pricing and bid development. The Actuarial Analyst 1, Pricing work assignments are often straightforward and of moderate complexity. The Actuarial Analyst 1, Pricing analyzes and forecasts financial, economic, and other data to provide accurate and timely informatio…",
-      "url": "https://www.adzuna.com/land/ad/6020965611?se=dAbRERcG8hGvsKpXe6Atlw&utm_medium=api&utm_source=75b5032a&v=D64D76854DD21579FA67B3E70480FB94A540FED4"
+      "url": "https://www.adzuna.com/land/ad/6020965611?se=9GDJT9MG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=75b5032a&v=D64D76854DD21579FA67B3E70480FB94A540FED4"
     },
     {
       "source": "Adzuna",
@@ -1744,7 +1766,7 @@
       "location": "Franklin D Roosevelt, Manhattan",
       "market": "Actuarial",
       "posted": "2026-12-23",
-      "postedAgeDays": 9,
+      "postedAgeDays": 10,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -1759,7 +1781,7 @@
       "location": "New York City, New York",
       "market": "Actuarial",
       "posted": "2026-12-21",
-      "postedAgeDays": 11,
+      "postedAgeDays": 12,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -1774,7 +1796,7 @@
       "location": "Chicago, Cook County",
       "market": "Health",
       "posted": "2026-12-20",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1792,7 +1814,7 @@
       "location": "Birmingham, Jefferson County",
       "market": "Health",
       "posted": "2026-12-20",
-      "postedAgeDays": 12,
+      "postedAgeDays": 13,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
@@ -1809,7 +1831,7 @@
       "location": "Detroit, Wayne County",
       "market": "Actuarial",
       "posted": "2026-12-19",
-      "postedAgeDays": 13,
+      "postedAgeDays": 14,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R"
@@ -1824,7 +1846,7 @@
       "location": "New York City, New York",
       "market": "Health",
       "posted": "2026-12-19",
-      "postedAgeDays": 13,
+      "postedAgeDays": 14,
       "experienceFit": "Likely early-career based on title/keywords",
       "skills": [
         "R",
